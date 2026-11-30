@@ -31,7 +31,6 @@ function reloadWord() {
             clickedElement = event.target;
 
             if (clickedElement.innerText === cards[num].translation) {
-                alert("Your answer is correct. 10 coins have been credited to your account.");
                 addCoins(10);
                 reloadWord();
             } else {
