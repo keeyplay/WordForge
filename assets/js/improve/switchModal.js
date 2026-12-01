@@ -4,17 +4,17 @@ const closeImModal = document.getElementById('closeImModal');
 const modalIM_ITS = document.getElementById('tesstImTrSk');
 
 function improveOpenModal() {
-    modalIM.style.display = "flex";
+    OpenCloseModal("modalIM","flex");
 }
 
 function improveCloseModal() {
-    modalIM.style.display = "none";
+    OpenCloseModal("modalIM","none");
 }
 
 function improveOpenModal_ImproveTranslateSkills() {
-    modalIM_ITS.style.display = "flex";
+    OpenCloseModal("modalIM_ITS","flex");
 }
 
 function improveCloseModal_ImproveTranslateSkills() {
-    modalIM_ITS.style.display = "none";
+    OpenCloseModal("modalIM_ITS","none");
 }
