@@ -151,3 +151,5 @@ i need add/fix:
 - make function to open ImTrSk
 - replace all open/close function to the new one
 - make a backend part of site
+- make authorization and 2 modes, like local mode and main mode, make race for users(normal mode users) 
+- make describtions of new modal (local mode modal)

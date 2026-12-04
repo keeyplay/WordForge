@@ -1549,3 +1549,9 @@ video {
     overflow-y: auto; 
     padding: 10px;
 }
+
+#block-mode {
+    position: fixed;
+    z-index: 1000;
+    margin-top: -35%;
+}
