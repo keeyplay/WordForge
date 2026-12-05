@@ -153,3 +153,6 @@ i need add/fix:
 - make a backend part of site
 - make authorization and 2 modes, like local mode and main mode, make race for users(normal mode users) 
 - make describtions of new modal (local mode modal)
+- buttons import and export(data, not cards) only for lm(local mode)
+- coins in ls not allowed in nm(normal mode)
+- same cards for lm and nm
