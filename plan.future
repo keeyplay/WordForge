@@ -156,3 +156,4 @@ i need add/fix:
 - buttons import and export(data, not cards) only for lm(local mode)
 - coins in ls not allowed in nm(normal mode)
 - same cards for lm and nm
+- make mobile version for "improves"
