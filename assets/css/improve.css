@@ -167,3 +167,9 @@
     transform: scale(1.05);
     cursor: pointer;
 }
+
+@media (max-width: 768px) {
+    #ChooseWayComp {
+        transform: scale(0.4);
+    }
+}
