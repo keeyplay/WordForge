@@ -1555,3 +1555,9 @@ video {
     z-index: 1000;
     margin-top: -35%;
 }
+
+#user-time {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
