@@ -1561,3 +1561,11 @@ video {
     align-items: center;
     justify-content: center;
 }
+
+#user-reg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: gray;
+    margin-top: -5px;
+}

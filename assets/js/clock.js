@@ -1,4 +1,5 @@
 const timeEl = document.getElementById('user-time');
+const reg = document.getElementById('user-reg');
 
   function updateUserTime() {
     const now = new Date();
@@ -7,6 +8,7 @@ const timeEl = document.getElementById('user-time');
       hour: '2-digit',
       minute: '2-digit'
     });
+    reg.textContent = Intl.DateTimeFormat().resolvedOptions().timeZone;
   }
 
   updateUserTime();
