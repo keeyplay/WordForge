@@ -159,3 +159,4 @@ i need add/fix:
 - make mobile version for "improves"
 - make time for user +
 - make region of user next to time
+- make backend part of site (auth, coin topof users) with FastApi
