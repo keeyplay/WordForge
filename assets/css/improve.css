@@ -45,20 +45,20 @@
     transition: 0.2s ease;
 }
 
-#word {
+.word {
     font-size: 140px;
     display: flex;
     justify-content: center;
 }
 
-#txt-uneed {
+.txt-uneed {
     display: flex;
     justify-content: center;
     color: gray;
     margin-top: 15px;
 }
 
-#xCloseImModal {
+.xCloseImModal {
     position: fixed;
     margin-left: 96%;
     display: flex;
@@ -66,7 +66,7 @@
     justify-content: end;
 }
 
-#xCloseImModal:hover {
+.xCloseImModal:hover {
     transform: scale(1.1);
     color: red;
     cursor: pointer;
@@ -87,7 +87,7 @@
     
 }
 
-#answers {
+.answers {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
