@@ -160,3 +160,4 @@ i need add/fix:
 - make time for user +
 - make region of user next to time
 - make backend part of site (auth, coin topof users) with FastApi
+- make coin shop (buy custom theme)

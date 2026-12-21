@@ -25,3 +25,19 @@ function addCoins(amount) {
 
     return "+" + amount + " coins";
 }
+
+function removeCoins(amount) {
+    UIcoin.style.display = "flex";
+    localStorage.setItem('coins', Number(localStorage.getItem('coins')) - amount);
+    UIcoin.style.bottom = Math.floor(Math.random() * (80 - 20 + 1)) + 20 + "%";
+    UIcoin.style.right = Math.floor(Math.random() * (80 - 20 + 1)) + 20 + "%";
+    UIcoin.style.animation = 'coinShow 1s';
+    UIcoinAmount.innerText = "-" + amount;
+
+    setTimeout(function() {
+        UIcoin.style.display = "none";
+        UIcoin.style.animation = '';
+    }, 1000)
+
+    return "-" + amount + " coins";
+}
