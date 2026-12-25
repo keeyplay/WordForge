@@ -17,7 +17,8 @@ const milestones = {
         ar: "تمت إضافة البطاقة الأولى! 🎉",
         it: "Prima carta aggiunta! 🎉",
         fr: "Première carte ajoutée ! 🎉",
-        be: "Першая картка дададзена! 🎉"
+        be: "Першая картка дададзена! 🎉",
+        hy: "Առաջին քարտը ավելացված է! 🎉"
     },
     2: {
         en: "2 cards — the journey begins!",
@@ -36,7 +37,8 @@ const milestones = {
         ar: "2 بطاقات — الرحلة تبدأ!",
         it: "2 carte — il viaggio inizia!",
         fr: "2 cartes — le voyage commence !",
-        be: "2 карткі — падарожжа пачынаецца!"
+        be: "2 карткі — падарожжа пачынаецца!",
+        hy: "2 քարտ — ճանապարհորդությունը սկսվում է! 🎉"
     },
     3: {
         en: "3 cards — you started!",
@@ -55,7 +57,8 @@ const milestones = {
         ar: "3 بطاقات — لقد بدأت!",
         it: "3 carte — hai iniziato!",
         fr: "3 cartes — tu as commencé !",
-        be: "3 карткі — ты пачаў!"
+        be: "3 карткі — ты пачаў!",
+        hy: "3 քարտ — դու սկսեցիր!"
     },
     4: {
         en: "4 cards — building the habit!",
@@ -74,7 +77,8 @@ const milestones = {
         ar: "4 بطاقات — تبني العادة!",
         it: "4 carte — stai costruendo l'abitudine!",
         fr: "4 cartes — tu construis l'habitude !",
-        be: "4 карткі — фармуеш звычку!"
+        be: "4 карткі — фармуеш звычку!",
+        hy: "4 քարտ — ձևավորում ես սովորությունը!"
     },
     5: {
         en: "5 cards — great start!",
@@ -93,7 +97,8 @@ const milestones = {
         ar: "5 بطاقات — بداية رائعة!",
         it: "5 carte — ottimo inizio!",
         fr: "5 cartes — excellent départ !",
-        be: "5 картак — выдатны старт!"
+        be: "5 картак — выдатны старт!",
+        hy: "5 քարտ — հիանալի մեկնարկ!"
     },
     6: {
         en: "6 cards — you're getting into it!",
@@ -112,7 +117,8 @@ const milestones = {
         ar: "6 بطاقات — أنت تدخل في الجو!",
         it: "6 carte — ci stai prendendo gusto!",
         fr: "6 cartes — tu commences à y prendre goût !",
-        be: "6 картак — ты ўцягваешся!"
+        be: "6 картак — ты ўцягваешся!",
+        hy: "6 քարտ — դու արդեն զգում ես!"
     },
     7: {
         en: "7 cards — a lucky start!",
@@ -131,7 +137,8 @@ const milestones = {
         ar: "7 بطاقات — بداية محظوظة!",
         it: "7 carte — un inizio fortunato!",
         fr: "7 cartes — un début chanceux !",
-        be: "7 картак — шчаслівы пачатак!"
+        be: "7 картак — шчаслівы пачатак!",
+        hy: "7 քարտ — բախտավոր մեկնարկ!"
     },
     8: {
         en: "8 cards — steady pace!",
@@ -150,7 +157,8 @@ const milestones = {
         ar: "8 بطاقات — وتيرة ثابتة!",
         it: "8 carte — ritmo costante!",
         fr: "8 cartes — rythme régulier !",
-        be: "8 картак — стабільны тэмп!"
+        be: "8 картак — стабільны тэмп!",
+        hy: "8 քարտ — կայուն տեմպ!"
     },
     9: {
         en: "9 cards — one more to double digits!",
@@ -169,7 +177,8 @@ const milestones = {
         ar: "9 بطاقات — واحدة أخرى للأرقام المزدوجة!",
         it: "9 carte — una in più per le doppie cifre!",
         fr: "9 cartes — encore une pour les deux chiffres !",
-        be: "9 картак — яшчэ адна да двухзначнага!"
+        be: "9 картак — яшчэ адна да двухзначнага!",
+        hy: "9 քարտ — ևս մեկը երկնիշ թվի համար!"
     },
     10: {
         en: "10 cards — you're learning!",
@@ -188,7 +197,8 @@ const milestones = {
         ar: "10 بطاقات — أنت تتعلم!",
         it: "10 carte — stai imparando!",
         fr: "10 cartes — tu apprends !",
-        be: "10 картак — ты ўжо вучышся!"
+        be: "10 картак — ты ўжо вучышся!",
+        hy: "10 քարտ — դու արդեն սովորում ես!"
     },
     12: {
         en: "12 cards — a dozen down!",
@@ -207,7 +217,8 @@ const milestones = {
         ar: "12 بطاقة — دستة كاملة!",
         it: "12 carte — una dozzina fatta!",
         fr: "12 cartes — une douzaine de faite !",
-        be: "12 картак — дзясятак ззаду!"
+        be: "12 картак — дзясятак ззаду!",
+        hy: "12 քարտ — տասնյակը հետևում է!"
     },
     15: {
         en: "15 cards — keep the momentum!",
@@ -226,7 +237,8 @@ const milestones = {
         ar: "15 بطاقة — حافظ على الزخم!",
         it: "15 carte — mantieni lo slancio!",
         fr: "15 cartes — garde l'élan !",
-        be: "15 картак — трымай тэмп!"
+        be: "15 картак — трымай тэмп!",
+        hy: "15 քարտ — պահպանիր թափը!"
     },
     20: {
         en: "20 cards — you're on a roll!",
@@ -245,7 +257,8 @@ const milestones = {
         ar: "20 بطاقة — أنت في حالة جيدة!",
         it: "20 carte — sei in forma!",
         fr: "20 cartes — tu es en pleine forme !",
-        be: "20 картак — ты ў удары!"
+        be: "20 картак — ты ў удары!",
+        hy: "20 քարտ — դու թափի մեջ ես!"
     },
     25: {
         en: "25 cards — keep going!",
@@ -264,7 +277,8 @@ const milestones = {
         ar: "25 بطاقة — استمر!",
         it: "25 carte — continua così!",
         fr: "25 cartes — continue comme ça !",
-        be: "25 картак — працягвай у тым жа духу!"
+        be: "25 картак — працягвай у тым жа духу!",
+        hy: "25 քարտ — շարունակիր!"
     },
     30: {
         en: "30 cards — solid progress!",
@@ -283,7 +297,8 @@ const milestones = {
         ar: "30 بطاقة — تقدم ملموس!",
         it: "30 carte — progresso solido!",
         fr: "30 cartes — progrès solide !",
-        be: "30 картак — упэўнены прагрэс!"
+        be: "30 картак — упэўнены прагрэс!",
+        hy: "30 քարտ — վստահ առաջընթաց!"
     },
     35: {
         en: "35 cards — over a third to 100!",
@@ -302,7 +317,8 @@ const milestones = {
         ar: "35 بطاقة — أكثر من الثلث إلى 100!",
         it: "35 carte — più di un terzo verso 100!",
         fr: "35 cartes — plus d'un tiers vers 100 !",
-        be: "35 картак — больш за трэць шляху да 100!"
+        be: "35 картак — больш за трэць шляху да 100!",
+        hy: "35 քարտ — ավելի քան մեկ երրորդը մինչև 100!"
     },
     40: {
         en: "40 cards — impressive!",
@@ -321,7 +337,8 @@ const milestones = {
         ar: "40 بطاقة — مثير للإعجاب!",
         it: "40 carte — impressionante!",
         fr: "40 cartes — impressionnant !",
-        be: "40 картак — уражвае!"
+        be: "40 картак — уражвае!",
+        hy: "40 քարտ — տպավորիչ է!"
     },
     45: {
         en: "45 cards — almost halfway!",
@@ -340,7 +357,8 @@ const milestones = {
         ar: "45 بطاقة — تقريبًا في المنتصف!",
         it: "45 carte — quasi a metà!",
         fr: "45 cartes — presque à moitié !",
-        be: "45 картак — амаль палова!"
+        be: "45 картак — амаль палова!",
+        hy: "45 քարտ — գրեթե կիսով չափ!"
     },
     50: {
         en: "50 cards — wow!",
@@ -359,7 +377,8 @@ const milestones = {
         ar: "50 بطاقة — رائع!",
         it: "50 carte — wow!",
         fr: "50 cartes — wow !",
-        be: "50 картак — вау!"
+        be: "50 картак — вау!",
+        hy: "50 քարտ — վա՜յ!"
     },
     60: {
         en: "60 cards — over halfway to 100!",
@@ -378,7 +397,8 @@ const milestones = {
         ar: "60 بطاقة — أكثر من النصف إلى 100!",
         it: "60 carte — più della metà verso 100!",
         fr: "60 cartes — plus de la moitié vers 100 !",
-        be: "60 картак — больш за палову да 100!"
+        be: "60 картак — больш за палову да 100!",
+        hy: "60 քարտ — ավելի քան կեսը մինչև 100!"
     },
     70: {
         en: "70 cards — the finish line is close!",
@@ -397,7 +417,8 @@ const milestones = {
         ar: "70 بطاقة — خط النهاية قريب!",
         it: "70 carte — il traguardo è vicino!",
         fr: "70 cartes — la ligne d'arrivée est proche !",
-        be: "70 картак — фінішная прамая блізка!"
+        be: "70 картак — фінішная прамая блізка!",
+        hy: "70 քարտ — ֆինիշը մոտ է!"
     },
     75: {
         en: "75 cards — halfway to 150!",
@@ -416,7 +437,8 @@ const milestones = {
         ar: "75 بطاقة — في منتصف الطريق إلى 150!",
         it: "75 carte — a metà strada verso 150!",
         fr: "75 cartes — à mi-chemin vers 150 !",
-        be: "75 картак — палова шляху да 150!"
+        be: "75 картак — палова шляху да 150!",
+        hy: "75 քարտ — կիսով չափ մինչև 150!"
     },
     80: {
         en: "80 cards — closing in on 100!",
@@ -435,7 +457,8 @@ const milestones = {
         ar: "80 بطاقة — تقترب من 100!",
         it: "80 carte — ti avvicini a 100!",
         fr: "80 cartes — tu approches de 100 !",
-        be: "80 картак — набліжаешся да 100!"
+        be: "80 картак — набліжаешся да 100!",
+        hy: "80 քարտ — մոտենում ես 100-ին!"
     },
     90: {
         en: "90 cards — so close to triple digits!",
@@ -454,7 +477,8 @@ const milestones = {
         ar: "90 بطاقة — قريب جدًا من ثلاثة أرقام!",
         it: "90 carte — così vicino alle tre cifre!",
         fr: "90 cartes — si près des trois chiffres !",
-        be: "90 картак — так блізка да трохзначнага!"
+        be: "90 картак — так блізка да трохзначнага!",
+        hy: "90 քարտ — եռանիշ թվից այնքան մոտ!"
     },
     100: {
         en: "100 cards — A1 Beginner! You know the essential core of language. 🎯",
@@ -473,7 +497,8 @@ const milestones = {
         ar: "100 بطاقة — A1 مبتدئ! أنت تعرف الجوهر الأساسي للغة. 🎯",
         it: "100 carte — A1 Principiante! Conosci il nucleo essenziale della lingua. 🎯",
         fr: "100 cartes — A1 Débutant ! Tu connais le noyau essentiel de la langue. 🎯",
-        be: "100 картак — A1 Пачатковец! Ты ведаеш аснову мовы. 🎯"
+        be: "100 картак — A1 Пачатковец! Ты ведаеш аснову мовы. 🎯",
+        hy: "100 քարտ — A1 Սկսնակ! Դու գիտես լեզվի էական հիմքը։ 🎯"
     },
     150: {
         en: "150 cards — you're building something real!",
@@ -492,7 +517,8 @@ const milestones = {
         ar: "150 بطاقة — أنت تبني شيئًا حقيقيًا!",
         it: "150 carte — stai costruendo qualcosa di reale!",
         fr: "150 cartes — tu construis quelque chose de réel !",
-        be: "150 картак — ты будуеш нешта сапраўднае!"
+        be: "150 картак — ты будуеш нешта сапраўднае!",
+        hy: "150 քարտ — դու կառուցում ես ինչ-որ իրական բան!"
     },
     200: {
         en: "200 cards — serious progress!",
@@ -511,7 +537,8 @@ const milestones = {
         ar: "200 بطاقة — تقدم جدي!",
         it: "200 carte — progresso serio!",
         fr: "200 cartes — progrès sérieux !",
-        be: "200 картак — сур'ёзны прагрэс!"
+        be: "200 картак — сур'ёзны прагрэс!",
+        hy: "200 քարտ — լուրջ առաջընթաց!"
     },
     250: {
         en: "250 cards — a quarter of the way to 1000!",
@@ -530,7 +557,8 @@ const milestones = {
         ar: "250 بطاقة — ربع الطريق إلى 1000!",
         it: "250 carte — un quarto del cammino verso 1000!",
         fr: "250 cartes — un quart du chemin vers 1000 !",
-        be: "250 картак — чвэрць шляху да 1000!"
+        be: "250 картак — чвэрць шляху да 1000!",
+        hy: "250 քարտ — մեկ քառորդը մինչև 1000!"
     },
     300: {
         en: "300 cards — you're unstoppable!",
@@ -549,7 +577,8 @@ const milestones = {
         ar: "300 بطاقة — أنت لا يمكن إيقافك!",
         it: "300 carte — sei inarrestabile!",
         fr: "300 cartes — tu es inarrêtable !",
-        be: "300 картак — цябе не спыніць!"
+        be: "300 картак — цябе не спыніць!",
+        hy: "300 քարտ — քեզ չես կարող կանգնեցնել!"
     },
     400: {
         en: "400 cards — consistency is your superpower!",
@@ -568,7 +597,8 @@ const milestones = {
         ar: "400 بطاقة — الاستمرارية هي قوتك الخارقة!",
         it: "400 carte — la costanza è il tuo superpotere!",
         fr: "400 cartes — la régularité est ton superpouvoir !",
-        be: "400 картак — паслядоўнасць — твая суперсіла!"
+        be: "400 картак — паслядоўнасць — твая суперсіла!",
+        hy: "400 քարտ — հետևողականությունը քո գերհզորությունն է!"
     },
     500: {
         en: "500 cards — still A1, but getting stronger! 💪",
@@ -587,7 +617,8 @@ const milestones = {
         ar: "500 بطاقة — لا تزال في A1، لكنك تصبح أقوى! 💪",
         it: "500 carte — ancora A1, ma stai diventando più forte! 💪",
         fr: "500 cartes — toujours A1, mais tu deviens plus fort ! 💪",
-        be: "500 картак — усё яшчэ A1, але становішся мацней! 💪"
+        be: "500 картак — усё яшчэ A1, але становішся мацней! 💪",
+        hy: "500 քարտ — դեռ A1, բայց դառնում ես ավելի ուժեղ! 💪"
     },
     750: {
         en: "750 cards — three quarters to 1000!",
@@ -606,7 +637,8 @@ const milestones = {
         ar: "750 بطاقة — ثلاثة أرباع الطريق إلى 1000!",
         it: "750 carte — tre quarti del cammino verso 1000!",
         fr: "750 cartes — trois quarts du chemin vers 1000 !",
-        be: "750 картак — тры чвэрці шляху да 1000!"
+        be: "750 картак — тры чвэрці шляху да 1000!",
+        hy: "750 քարտ — երեք քառորդը մինչև 1000!"
     },
     1000: {
         en: "1000 cards — A2 Elementary! You can handle everyday situations now. 🗣️",
@@ -625,7 +657,8 @@ const milestones = {
         ar: "1000 بطاقة — A2 ابتدائي! يمكنك التعامل مع المواقف اليومية الآن. 🗣️",
         it: "1000 carte — A2 Elementare! Ora sai affrontare le situazioni quotidiane. 🗣️",
         fr: "1000 cartes — A2 Élémentaire ! Tu peux gérer les situations quotidiennes maintenant. 🗣️",
-        be: "1000 картак — A2 Элементарны! Цяпер ты справляешся з паўсядзённымі сітуацыямі. 🗣️"
+        be: "1000 картак — A2 Элементарны! Цяпер ты справляешся з паўсядзённымі сітуацыямі. 🗣️",
+        hy: "1000 քարտ — A2 Տարրական! Այժմ կարող ես հաղթահարել առօրյա իրավիճակները։ 🗣️"
     },
     1500: {
         en: "1500 cards — halfway to B1!",
@@ -644,7 +677,8 @@ const milestones = {
         ar: "1500 بطاقة — في منتصف الطريق إلى B1!",
         it: "1500 carte — a metà strada verso B1!",
         fr: "1500 cartes — à mi-chemin vers B1 !",
-        be: "1500 картак — палова шляху да B1!"
+        be: "1500 картак — палова шляху да B1!",
+        hy: "1500 քարտ — կիսով չափ մինչև B1!"
     },
     2000: {
         en: "2000 cards — B1 Intermediate! You're an independent user. HUGE milestone! 🚀",
@@ -663,7 +697,8 @@ const milestones = {
         ar: "2000 بطاقة — B1 متوسط! أنت مستخدم مستقل. إنجاز ضخم! 🚀",
         it: "2000 carte — B1 Intermedio! Sei un utente indipendente. TRAGUARDO ENORME! 🚀",
         fr: "2000 cartes — B1 Intermédiaire ! Tu es un utilisateur indépendant. ÉNORME étape ! 🚀",
-        be: "2000 картак — B1 Сярэдні! Ты самастойны карыстальнік. ВЯЛІЗНЫ поспех! 🚀"
+        be: "2000 картак — B1 Сярэдні! Ты самастойны карыстальнік. ВЯЛІЗНЫ поспех! 🚀",
+        hy: "2000 քարտ — B1 Միջին! Դու անկախ օգտատեր ես։ ՀՍԿԱՅԱԿԱՆ իրադարձություն! 🚀"
     },
     3000: {
         en: "3000 cards — you're crushing it!",
@@ -682,7 +717,8 @@ const milestones = {
         ar: "3000 بطاقة — أنت تبلي بلاءً حسنًا!",
         it: "3000 carte — stai spaccando tutto!",
         fr: "3000 cartes — tu déchires tout !",
-        be: "3000 картак — ты проста космас!"
+        be: "3000 картак — ты проста космас!",
+        hy: "3000 քարտ — դու պարզապես տիեզերք ես!"
     },
     4000: {
         en: "4000 cards — B2 Upper Intermediate! Fluent conversations unlocked. 🔥",
@@ -701,7 +737,8 @@ const milestones = {
         ar: "4000 بطاقة — B2 فوق المتوسط! تم فتح المحادثات بطلاقة. 🔥",
         it: "4000 carte — B2 Intermedio Superiore! Conversazioni fluenti sbloccate. 🔥",
         fr: "4000 cartes — B2 Intermédiaire Supérieur ! Conversations fluides débloquées. 🔥",
-        be: "4000 картак — B2 Вышэй сярэдняга! Беглыя размовы разблакаваны. 🔥"
+        be: "4000 картак — B2 Вышэй сярэдняга! Беглыя размовы разблакаваны. 🔥",
+        hy: "4000 քարտ — B2 Միջինից բարձր! Ազատ զրույցները բացված են։ 🔥"
     },
     6000: {
         en: "6000 cards — three quarters to C1!",
@@ -720,7 +757,8 @@ const milestones = {
         ar: "6000 بطاقة — ثلاثة أرباع الطريق إلى C1!",
         it: "6000 carte — tre quarti del cammino verso C1!",
         fr: "6000 cartes — trois quarts du chemin vers C1 !",
-        be: "6000 картак — тры чвэрці шляху да C1!"
+        be: "6000 картак — тры чвэрці шляху да C1!",
+        hy: "6000 քարտ — երեք քառորդը մինչև C1!"
     },
     8000: {
         en: "8000 cards — C1 Advanced! Native-like command. Massive respect! 🏆",
@@ -739,7 +777,8 @@ const milestones = {
         ar: "8000 بطاقة — C1 متقدم! إتقان شبه أصلي. احترام هائل! 🏆",
         it: "8000 carte — C1 Avanzato! Padronanza quasi nativa. Enorme rispetto! 🏆",
         fr: "8000 cartes — C1 Avancé ! Maîtrise quasi native. Énorme respect ! 🏆",
-        be: "8000 картак — C1 Прасунуты! Валоданне на ўзроўні носьбіта. Вялікая павага! 🏆"
+        be: "8000 картак — C1 Прасунуты! Валоданне на ўзроўні носьбіта. Вялікая павага! 🏆",
+        hy: "8000 քարտ — C1 Առաջադեմ! Մայրենիի մակարդակ։ Հսկայական հարգանք! 🏆"
     },
     12000: {
         en: "12000 cards — three quarters to C2!",
@@ -758,7 +797,8 @@ const milestones = {
         ar: "12000 بطاقة — ثلاثة أرباع الطريق إلى C2!",
         it: "12000 carte — tre quarti del cammino verso C2!",
         fr: "12000 cartes — trois quarts du chemin vers C2 !",
-        be: "12000 картак — тры чвэрці шляху да C2!"
+        be: "12000 картак — тры чвэрці шляху да C2!",
+        hy: "12000 քարտ — երեք քառորդը մինչև C2!"
     },
     16000: {
         en: "16000 cards — C2 Proficiency! You're a master of language. 👑",
@@ -777,7 +817,8 @@ const milestones = {
         ar: "16000 بطاقة — C2 إتقان! أنت سيد اللغة. 👑",
         it: "16000 carte — C2 Padronanza! Sei un maestro della lingua. 👑",
         fr: "16000 cartes — C2 Maîtrise ! Tu es un maître de la langue. 👑",
-        be: "16000 картак — C2 Дасканалае валоданне! Ты майстар мовы. 👑"
+        be: "16000 картак — C2 Дасканалае валоданне! Ты майстар мовы. 👑",
+        hy: "16000 քարտ — C2 Վարպետություն! Դու լեզվի վարպետ ես։ 👑"
     },
     18000: {
         en: "18000 cards — you're almost a legend!",
@@ -796,7 +837,8 @@ const milestones = {
         ar: "18000 بطاقة — أنت تقريبًا أسطورة!",
         it: "18000 carte — sei quasi una leggenda!",
         fr: "18000 cartes — tu es presque une légende !",
-        be: "18000 картак — ты амаль легенда!"
+        be: "18000 картак — ты амаль легенда!",
+        hy: "18000 քարտ — դու գրեթե լեգենդ ես!"
     },
     20000: {
         en: "20000 cards — WordForge Legend! 🌟",
@@ -815,7 +857,8 @@ const milestones = {
         ar: "20000 بطاقة — أسطورة WordForge! 🌟",
         it: "20000 carte — Leggenda di WordForge! 🌟",
         fr: "20000 cartes — Légende de WordForge ! 🌟",
-        be: "20000 картак — Легенда WordForge! 🌟"
+        be: "20000 картак — Легенда WordForge! 🌟",
+        hy: "20000 քարտ — WordForge-ի լեգենդ! 🌟"
     },
     25000: {
         en: "25000 cards — beyond legend!",
@@ -834,7 +877,8 @@ const milestones = {
         ar: "25000 بطاقة — ما وراء الأسطورة!",
         it: "25000 carte — oltre la leggenda!",
         fr: "25000 cartes — au-delà de la légende !",
-        be: "25000 картак — за межамі легенды!"
+        be: "25000 картак — за межамі легенды!",
+        hy: "25000 քարտ — լեգենդից այն կողմ!"
     },
     30000: {
         en: "30000 cards — you are the language now!",
@@ -853,6 +897,7 @@ const milestones = {
         ar: "30000 بطاقة — أنت الآن اللغة نفسها!",
         it: "30000 carte — ora sei tu la lingua!",
         fr: "30000 cartes — maintenant c'est toi la langue !",
-        be: "30000 картак — цяпер ты і ёсць мова!"
+        be: "30000 картак — цяпер ты і ёсць мова!",
+        hy: "30000 քարտ — այժմ դու ինքդ ես լեզուն!"
     }
 };

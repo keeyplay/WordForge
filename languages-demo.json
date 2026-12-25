@@ -16,7 +16,8 @@
     "ar": "WordForge",
     "fr": "WordForge",
     "it": "WordForge",
-    "be": "WordForge"
+    "be": "WordForge",
+    "hy": "WordForge"
   },
   "lewo": {
     "en": "Learn words.",
@@ -35,7 +36,8 @@
     "ar": "تعلم الكلمات.",
     "fr": "Apprenez des mots.",
     "it": "Impara le parole.",
-    "be": "Вучы словы."
+    "be": "Вучы словы.",
+    "hy": "Սովորիր բառեր։"
   },
   "eaco": {
     "en": "Earn coins.",
@@ -54,7 +56,8 @@
     "ar": "اكسب العملات.",
     "fr": "Gagnez des pièces.",
     "it": "Guadagna monete.",
-    "be": "Зарабляй манеты."
+    "be": "Зарабляй манеты.",
+    "hy": "Վաստակիր մետաղադրամներ։"
   },
   "buyovo": {
     "en": "Build your vocabulary.",
@@ -73,7 +76,8 @@
     "ar": "ابنِ مفرداتك.",
     "fr": "Développez votre vocabulaire.",
     "it": "Costruisci il tuo vocabolario.",
-    "be": "Развівай слоўнікавы запас."
+    "be": "Развівай слоўнікавы запас.",
+    "hy": "Կառուցիր բառապաշարդ։"
   },
   "butt-lang": {
     "en": "🇬🇧",
@@ -92,7 +96,8 @@
     "ar": "🇸🇦",
     "fr": "🇫🇷",
     "it": "🇮🇹",
-    "be": "🇧🇾"
+    "be": "🇧🇾",
+    "hy": "🇦🇲"
   },
   "nosiup": {
     "en": "No sign-up. No payments. Just open and learn. Designed for students, travelers and developers.",
@@ -111,7 +116,8 @@
     "ar": "بدون تسجيل. بدون دفع. فقط افتح وتعلم. مصمم للطلاب والمسافرين والمطورين.",
     "fr": "Sans inscription. Sans paiement. Ouvrez et apprenez. Conçu pour les étudiants, les voyageurs et les développeurs.",
     "it": "Senza registrazione. Senza pagamenti. Apri e impara. Progettato per studenti, viaggiatori e sviluppatori.",
-    "be": "Без рэгістрацыі. Без плацяжоў. Проста адкрый і вучы. Створана для студэнтаў, падарожнікаў і распрацоўшчыкаў."
+    "be": "Без рэгістрацыі. Без плацяжоў. Проста адкрый і вучы. Створана для студэнтаў, падарожнікаў і распрацоўшчыкаў.",
+    "hy": "Առանց գրանցման։ Առանց վճարումների։ Պարզապես բացեք և սովորեք։ Նախատեսված է ուսանողների, ճանապարհորդների և ծրագրավորողների համար։"
   },
   "TryItNow": {
     "en": "Try it now",
@@ -130,7 +136,8 @@
     "ar": "جربه الآن",
     "fr": "Essayez maintenant",
     "it": "Provalo ora",
-    "be": "Паспрабаваць"
+    "be": "Паспрабаваць",
+    "hy": "Փորձեք հիմա"
   },
   "HowItWorks": {
     "en": "How it works",
@@ -149,7 +156,8 @@
     "ar": "كيف يعمل",
     "fr": "Comment ça marche",
     "it": "Come funziona",
-    "be": "Як гэта працуе"
+    "be": "Як гэта працуе",
+    "hy": "Ինչպես է աշխատում"
   },
   "bykeeyplay": {
     "en": "By keeyplay",
@@ -168,7 +176,8 @@
     "ar": "بواسطة keeyplay",
     "fr": "Par keeyplay",
     "it": "Di keeyplay",
-    "be": "Ад keeyplay"
+    "be": "Ад keeyplay",
+    "hy": "keeyplay-ից"
   },
   "stepstolearn": {
     "en": "Steps to learn languages",
@@ -187,7 +196,8 @@
     "ar": "خطوات تعلم اللغات",
     "fr": "Étapes pour apprendre les langues",
     "it": "Passi per imparare le lingue",
-    "be": "Крокі для вывучэння моў"
+    "be": "Крокі для вывучэння моў",
+    "hy": "Լեզուներ սովորելու քայլերը"
   },
   "vocabulary": {
     "en": "1. Vocabulary",
@@ -206,7 +216,8 @@
     "ar": "1. المفردات",
     "fr": "1. Vocabulaire",
     "it": "1. Vocabolario",
-    "be": "1. Слоўнікавы запас"
+    "be": "1. Слоўнікавы запас",
+    "hy": "1. Բառապաշար"
   },
   "buyovo1": {
     "en": "Build your vocabulary first — the foundation of everything. Without words, there's nothing to connect with grammar or use in practice. Focus on the most frequent words, repeat them daily, and train your brain to recognize them instantly. This is the base that makes every other step easier.",
@@ -225,7 +236,8 @@
     "ar": "ابنِ مفرداتك أولاً — أساس كل شيء. بدون كلمات، لا يوجد شيء لربطه بالقواعد أو استخدامه في الممارسة. ركز على الكلمات الأكثر شيوعًا، وكررها يوميًا، ودرب عقلك على التعرف عليها فورًا. هذا هو الأساس الذي يجعل كل خطوة أخرى أسهل.",
     "fr": "Développez d'abord votre vocabulaire — la base de tout. Sans mots, il n'y a rien à relier à la grammaire ni à utiliser en pratique. Concentrez-vous sur les mots les plus fréquents, répétez-les quotidiennement et entraînez votre cerveau à les reconnaître instantanément. C'est la base qui rend toutes les autres étapes plus faciles.",
     "it": "Costruisci prima il tuo vocabolario — la base di tutto. Senza parole, non c'è nulla da collegare alla grammatica o da usare nella pratica. Concentrati sulle parole più frequenti, ripetile ogni giorno e allena il tuo cervello a riconoscerle all'istante. Questa è la base che rende tutti gli altri passi più facili.",
-    "be": "Спачатку развівай слоўнікавы запас — аснову ўсяго. Без слоў няма з чым злучаць граматыку і няма чаго выкарыстоўваць на практыцы. Засяродзься на самых частых словах, паўтарай іх штодзённа і трэніруй мозг пазнаваць іх імгненна. Гэта база, якая робіць усе астатнія крокі лягчэйшымі."
+    "be": "Спачатку развівай слоўнікавы запас — аснову ўсяго. Без слоў няма з чым злучаць граматыку і няма чаго выкарыстоўваць на практыцы. Засяродзься на самых частых словах, паўтарай іх штодзённа і трэніруй мозг пазнаваць іх імгненна. Гэта база, якая робіць усе астатнія крокі лягчэйшымі.",
+    "hy": "Նախ կառուցիր բառապաշարդ՝ ամեն ինչի հիմքը։ Առանց բառերի չկա ոչինչ, ինչ կարելի է կապել քերականության հետ կամ օգտագործել պրակտիկայում։ Կենտրոնացիր ամենահաճախակի բառերի վրա, կրկնիր դրանք օրական և մարզիր ուղեղդ անմիջապես ճանաչելու դրանք։ Սա այն հիմքն է, որը հեշտացնում է մյուս բոլոր քայլերը։"
   },
   "grammar": {
     "en": "2. Grammar",
@@ -244,7 +256,8 @@
     "ar": "2. القواعد",
     "fr": "2. Grammaire",
     "it": "2. Grammatica",
-    "be": "2. Граматыка"
+    "be": "2. Граматыка",
+    "hy": "2. Քերականություն"
   },
   "lehothla": {
     "en": "Learn how the language fits together — not rules, but patterns. Grammar gives your words a framework to live in, turning random vocabulary into clear, meaningful messages. Without it, you have bricks but no blueprint.",
@@ -263,7 +276,8 @@
     "ar": "تعلم كيف تتلاءم اللغة معًا — ليست قواعد، بل أنماط. تمنح القواعد كلماتك إطارًا لتعيش فيه، وتحول المفردات العشوائية إلى رسائل واضحة وذات مغزى. بدونها، لديك طوب ولكن لا مخطط.",
     "fr": "Apprenez comment la langue s'assemble — pas des règles, mais des schémas. La grammaire donne à vos mots un cadre dans lequel vivre, transformant le vocabulaire aléatoire en messages clairs et significatifs. Sans elle, vous avez des briques mais pas de plan.",
     "it": "Impara come la lingua si unisce — non regole, ma schemi. La grammatica dà alle tue parole una struttura in cui vivere, trasformando il vocabolario casuale in messaggi chiari e significativi. Senza di essa, hai mattoni ma non un progetto.",
-    "be": "Даведайся, як мова складаецца разам — не правілы, а патрэны. Граматыка дае тваім словам каркас, ператвараючы выпадковы набор слоў у ясныя і асэнсаваныя паведамленні. Без яе ў цябе ёсць цэгла, але няма плана."
+    "be": "Даведайся, як мова складаецца разам — не правілы, а патрэны. Граматыка дае тваім словам каркас, ператвараючы выпадковы набор слоў у ясныя і асэнсаваныя паведамленні. Без яе ў цябе ёсць цэгла, але няма плана.",
+    "hy": "Իմացիր, թե ինչպես է լեզուն միանում՝ ոչ թե կանոններ, այլ նախշեր։ Քերականությունը տալիս է քո բառերին շրջանակ, պատահական բառապաշարը վերածելով հստակ և իմաստալից հաղորդագրությունների։ Առանց դրա դու ունես աղյուսներ, բայց չունես նախագիծ։"
   },
   "practice": {
     "en": "3. Practice",
@@ -282,7 +296,8 @@
     "ar": "3. الممارسة",
     "fr": "3. Pratique",
     "it": "3. Pratica",
-    "be": "3. Практыка"
+    "be": "3. Практыка",
+    "hy": "3. Պրակտիկա"
   },
   "usthla": {
     "en": "Use the language every day — listen, speak, read, write, make mistakes, and try again. Every real conversation rewires your brain to think faster and react naturally. You stop studying the language and start living it.",
@@ -301,7 +316,8 @@
     "ar": "استخدم اللغة كل يوم — استمع، تحدث، اقرأ، اكتب، ارتكب الأخطاء، وحاول مرة أخرى. كل محادثة حقيقية تعيد توصيل دماغك ليفكر بشكل أسرع ويتفاعل بشكل طبيعي. تتوقف عن دراسة اللغة وتبدأ في عيشها.",
     "fr": "Utilisez la langue tous les jours — écoutez, parlez, lisez, écrivez, faites des erreurs et réessayez. Chaque vraie conversation recâble votre cerveau pour penser plus vite et réagir naturellement. Vous arrêtez d'étudier la langue et commencez à la vivre.",
     "it": "Usa la lingua ogni giorno — ascolta, parla, leggi, scrivi, commetti errori e riprova. Ogni vera conversazione ricabla il tuo cervello per pensare più velocemente e reagire naturalmente. Smetti di studiare la lingua e inizi a viverla.",
-    "be": "Выкарыстоўвай мову штодзённа — слухай, гавары, чытай, пішы, памыляйся і спрабуй зноў. Кожная сапраўдная размова перабудоўвае твой мозг, каб думаць хутчэй і рэагаваць натуральна. Ты перастаеш вучыць мову і пачынаеш на ёй жыць."
+    "be": "Выкарыстоўвай мову штодзённа — слухай, гавары, чытай, пішы, памыляйся і спрабуй зноў. Кожная сапраўдная размова перабудоўвае твой мозг, каб думаць хутчэй і рэагаваць натуральна. Ты перастаеш вучыць мову і пачынаеш на ёй жыць.",
+    "hy": "Օգտագործիր լեզուն ամեն օր՝ լսիր, խոսիր, կարդա, գրիր, սխալվիր և նորից փորձիր։ Յուրաքանչյուր իրական զրույց վերալարում է ուղեղդ ավելի արագ մտածելու և բնական արձագանքելու համար։ Դու դադարում ես սովորել լեզուն և սկսում ես ապրել դրանով։"
   },
   "vocabEl": {
     "en": "Vocabulary is our element",
@@ -320,7 +336,8 @@
     "ar": "المفردات هي عنصرنا",
     "fr": "Le vocabulaire est notre élément",
     "it": "Il vocabolario è il nostro elemento",
-    "be": "Слоўнікавы запас — наша стыхія"
+    "be": "Слоўнікавы запас — наша стыхія",
+    "hy": "Բառապաշարը մեր տարերքն է"
   },
   "fea": {
     "en": "Features",
@@ -339,7 +356,8 @@
     "ar": "الميزات",
     "fr": "Fonctionnalités",
     "it": "Funzionalità",
-    "be": "Магчымасці"
+    "be": "Магчымасці",
+    "hy": "Հնարավորություններ"
   },
   "int": {
     "en": "Interactive Flashcards",
@@ -358,7 +376,8 @@
     "ar": "بطاقات تعليمية تفاعلية",
     "fr": "Cartes mémoire interactives",
     "it": "Flashcard interattive",
-    "be": "Інтэрактыўныя карткі"
+    "be": "Інтэрактыўныя карткі",
+    "hy": "Ինտերակտիվ քարտեր"
   },
   "int-le": {
     "en": "Learn faster with visual card repetition.",
@@ -377,7 +396,8 @@
     "ar": "تعلم بشكل أسرع مع تكرار البطاقات البصرية.",
     "fr": "Apprenez plus vite grâce à la répétition visuelle des cartes.",
     "it": "Impara più velocemente con la ripetizione visiva delle carte.",
-    "be": "Вучыся хутчэй з візуальным паўтарэннем картак."
+    "be": "Вучыся хутчэй з візуальным паўтарэннем картак.",
+    "hy": "Սովորիր ավելի արագ քարտերի վիզուալ կրկնությամբ։"
   },
   "coin": {
     "en": "Coin Rewards",
@@ -396,7 +416,8 @@
     "ar": "مكافآت العملات",
     "fr": "Récompenses en pièces",
     "it": "Ricompense in monete",
-    "be": "Узнагароды манетамі"
+    "be": "Узнагароды манетамі",
+    "hy": "Մետաղադրամի պարգևներ"
   },
   "coin-eaco": {
     "en": "Earn coins while building your vocabulary.",
@@ -415,7 +436,8 @@
     "ar": "اكسب العملات أثناء بناء مفرداتك.",
     "fr": "Gagnez des pièces en développant votre vocabulaire.",
     "it": "Guadagna monete mentre costruisci il tuo vocabolario.",
-    "be": "Зарабляй манеты, папаўняючы слоўнікавы запас."
+    "be": "Зарабляй манеты, папаўняючы слоўнікавы запас.",
+    "hy": "Վաստակիր մետաղադրամներ՝ կառուցելով բառապաշարդ։"
   },
   "streak": {
     "en": "Streak Tracking",
@@ -434,7 +456,8 @@
     "ar": "تتبع السلسلة",
     "fr": "Suivi des séries",
     "it": "Monitoraggio delle serie",
-    "be": "Адсочванне серый"
+    "be": "Адсочванне серый",
+    "hy": "Շարքի հետևում"
   },
   "streak-st": {
     "en": "Stay consistent and keep your streak alive.",
@@ -453,7 +476,8 @@
     "ar": "ابقَ ثابتًا وحافظ على سلسلتك.",
     "fr": "Restez régulier et gardez votre série en vie.",
     "it": "Resta costante e mantieni viva la tua serie.",
-    "be": "Будзь паслядоўным і трымай сваю серыю жывой."
+    "be": "Будзь паслядоўным і трымай сваю серыю жывой.",
+    "hy": "Մնա հետևողական և պահպանիր շարքդ կենդանի։"
   },
   "multi": {
     "en": "Multi-language",
@@ -472,7 +496,8 @@
     "ar": "متعدد اللغات",
     "fr": "Multilingue",
     "it": "Multilingue",
-    "be": "Шматмоўнасць"
+    "be": "Шматмоўнасць",
+    "hy": "Բազմալեզու"
   },
   "multi-su": {
     "en": "Supports EN, RU, DE, PL, SR and JA.",
@@ -491,7 +516,8 @@
     "ar": "يدعم الإنجليزية والروسية والألمانية والبولندية والصربية واليابانية والجورجية واليونانية والإسبانية والبرتغالية والفنلندية والصينية والهندية والعربية.",
     "fr": "Prend en charge EN, RU, DE, PL, SR, JA, KA, EL, ES, PT, FI, ZH, HI et FR.",
     "it": "Supporta EN, RU, DE, PL, SR, JA, KA, EL, ES, PT, FI, ZH, HI, FR e IT.",
-    "be": "Падтрымлівае EN, RU, DE, PL, SR, JA, KA, EL, ES, PT, FI, ZH, HI, FR, IT і BE."
+    "be": "Падтрымлівае EN, RU, DE, PL, SR, JA, KA, EL, ES, PT, FI, ZH, HI, FR, IT і BE.",
+    "hy": "Աջակցում է EN, RU, DE, PL, SR, JA, KA, EL, ES, PT, FI, ZH, HI, AR, FR, IT, BE և HY լեզուներին։"
   },
   "stats": {
     "en": "Stats Dashboard",
@@ -510,7 +536,8 @@
     "ar": "لوحة الإحصائيات",
     "fr": "Tableau de bord des statistiques",
     "it": "Pannello delle statistiche",
-    "be": "Панэль статыстыкі"
+    "be": "Панэль статыстыкі",
+    "hy": "Վիճակագրության վահանակ"
   },
   "stats-tr": {
     "en": "Track words learned and progress over time.",
@@ -529,7 +556,8 @@
     "ar": "تتبع الكلمات التي تعلمتها والتقدم بمرور الوقت.",
     "fr": "Suivez les mots appris et les progrès au fil du temps.",
     "it": "Monitora le parole apprese e i progressi nel tempo.",
-    "be": "Адсочвай вывучаныя словы і прагрэс з часам."
+    "be": "Адсочвай вывучаныя словы і прагрэс з часам.",
+    "hy": "Հետևիր սովորված բառերին և առաջընթացին ժամանակի ընթացքում։"
   },
   "export": {
     "en": "Export Tools",
@@ -548,7 +576,8 @@
     "ar": "أدوات التصدير",
     "fr": "Outils d'exportation",
     "it": "Strumenti di esportazione",
-    "be": "Інструменты экспарту"
+    "be": "Інструменты экспарту",
+    "hy": "Արտահանման գործիքներ"
   },
   "export-vo": {
     "en": "Export vocabulary to Anki or PDF.",
@@ -567,7 +596,8 @@
     "ar": "تصدير المفردات إلى Anki أو PDF.",
     "fr": "Exportez le vocabulaire vers Anki ou PDF.",
     "it": "Esporta il vocabolario in Anki o PDF.",
-    "be": "Экспартуй слоўнікавы запас у Anki або PDF."
+    "be": "Экспартуй слоўнікавы запас у Anki або PDF.",
+    "hy": "Արտահանիր բառապաշարը Anki կամ PDF։"
   },
   "howitorkd1": {
     "en": "How it works",
@@ -586,7 +616,8 @@
     "ar": "كيف يعمل",
     "fr": "Comment ça marche",
     "it": "Come funziona",
-    "be": "Як гэта працуе"
+    "be": "Як гэта працуе",
+    "hy": "Ինչպես է աշխատում"
   },
   "addaword": {
     "en": "Add a word",
@@ -605,7 +636,8 @@
     "ar": "أضف كلمة",
     "fr": "Ajouter un mot",
     "it": "Aggiungi una parola",
-    "be": "Дадай слова"
+    "be": "Дадай слова",
+    "hy": "Ավելացրու բառ"
   },
   "createyoow": {
     "en": "Create your own personal vocabulary list.",
@@ -624,7 +656,8 @@
     "ar": "أنشئ قائمة مفرداتك الشخصية.",
     "fr": "Créez votre propre liste de vocabulaire personnelle.",
     "it": "Crea la tua lista personale di vocaboli.",
-    "be": "Ствары свой асабісты спіс слоў."
+    "be": "Ствары свой асабісты спіс слоў.",
+    "hy": "Ստեղծիր քո անձնական բառապաշարի ցանկը։"
   },
   "learnwithcards": {
     "en": "Learn with cards",
@@ -643,7 +676,8 @@
     "ar": "تعلم بالبطاقات",
     "fr": "Apprenez avec des cartes",
     "it": "Impara con le carte",
-    "be": "Вучыся з карткамі"
+    "be": "Вучыся з карткамі",
+    "hy": "Սովորիր քարտերով"
   },
   "practiceus": {
     "en": "Practice using interactive flashcards.",
@@ -662,7 +696,8 @@
     "ar": "تدرب باستخدام البطاقات التعليمية التفاعلية.",
     "fr": "Entraînez-vous avec des cartes mémoire interactives.",
     "it": "Esercitati con flashcard interattive.",
-    "be": "Трэніруйся з інтэрактыўнымі карткамі."
+    "be": "Трэніруйся з інтэрактыўнымі карткамі.",
+    "hy": "Մարզվիր ինտերակտիվ քարտերի միջոցով։"
   },
   "trackprogress": {
     "en": "Track progress",
@@ -681,7 +716,8 @@
     "ar": "تتبع التقدم",
     "fr": "Suivez les progrès",
     "it": "Monitora i progressi",
-    "be": "Адсочвай прагрэс"
+    "be": "Адсочвай прагрэс",
+    "hy": "Հետևիր առաջընթացին"
   },
   "seest": {
     "en": "See streaks, coins and learning statistics.",
@@ -700,7 +736,8 @@
     "ar": "شاهد السلاسل والعملات وإحصائيات التعلم.",
     "fr": "Voyez les séries, les pièces et les statistiques d'apprentissage.",
     "it": "Vedi serie, monete e statistiche di apprendimento.",
-    "be": "Глядзі серыі, манеты і статыстыку навучання."
+    "be": "Глядзі серыі, манеты і статыстыку навучання.",
+    "hy": "Տես շարքերը, մետաղադրամները և ուսուցման վիճակագրությունը։"
   },
   "builtinpublic": {
     "en": "Built in public",
@@ -719,7 +756,8 @@
     "ar": "بُني علنًا",
     "fr": "Construit en public",
     "it": "Costruito in pubblico",
-    "be": "Будуем публічна"
+    "be": "Будуем публічна",
+    "hy": "Կառուցվում է հրապարակայնորեն"
   },
   "onecommit": {
     "en": "One commit. One tweet. Every single day.",
@@ -738,7 +776,8 @@
     "ar": "التزام واحد. تغريدة واحدة. كل يوم.",
     "fr": "Un commit. Un tweet. Chaque jour.",
     "it": "Un commit. Un tweet. Ogni giorno.",
-    "be": "Адзін коміт. Адзін твіт. Кожны дзень."
+    "be": "Адзін коміт. Адзін твіт. Кожны дзень.",
+    "hy": "Մեկ commit։ Մեկ tweet։ Ամեն օր։"
   },
   "writecode": {
     "en": "Write code",
@@ -757,7 +796,8 @@
     "ar": "اكتب الكود",
     "fr": "Écrivez du code",
     "it": "Scrivi codice",
-    "be": "Пішы код"
+    "be": "Пішы код",
+    "hy": "Գրիր կոդ"
   },
   "everyday": {
     "en": "Every day I open the editor and ship something. Even if it's small. Even if it's just a fix. Consistency over perfection.",
@@ -776,7 +816,8 @@
     "ar": "كل يوم أفتح المحرر وأطلق شيئًا. حتى لو كان صغيرًا. حتى لو كان مجرد إصلاح. الاستمرارية قبل الكمال.",
     "fr": "Chaque jour, j'ouvre l'éditeur et je publie quelque chose. Même si c'est petit. Même si ce n'est qu'un correctif. La régularité avant la perfection.",
     "it": "Ogni giorno apro l'editor e pubblico qualcosa. Anche se è piccolo. Anche se è solo una correzione. La costanza prima della perfezione.",
-    "be": "Кожны дзень я адкрываю рэдактар і нешта раблю. Нават калі гэта дробязь. Нават калі проста выпраўленне. Паслядоўнасць важнейшая за дасканаласць."
+    "be": "Кожны дзень я адкрываю рэдактар і нешта раблю. Нават калі гэта дробязь. Нават калі проста выпраўленне. Паслядоўнасць важнейшая за дасканаласць.",
+    "hy": "Ամեն օր բացում եմ խմբագրիչը և ինչ-որ բան թողարկում։ Նույնիսկ եթե փոքր է։ Նույնիսկ եթե պարզապես ուղղում է։ Հետևողականությունը գերազանցում է կատարելությանը։"
   },
   "days150": {
     "en": "150+ days and counting",
@@ -795,7 +836,8 @@
     "ar": "أكثر من 150 يومًا ولا يزال مستمرًا",
     "fr": "150+ jours et ça continue",
     "it": "150+ giorni e continua",
-    "be": "150+ дзён і працягваецца"
+    "be": "150+ дзён і працягваецца",
+    "hy": "150+ օր և շարունակվում է"
   },
   "shareit": {
     "en": "Share it",
@@ -814,7 +856,8 @@
     "ar": "شاركه",
     "fr": "Partagez-le",
     "it": "Condividilo",
-    "be": "Дзяліся гэтым"
+    "be": "Дзяліся гэтым",
+    "hy": "Կիսվիր դրանով"
   },
   "everycommits1": {
     "en": "Every commit turns into a tweet. I share what I built, what broke, what I learned. No filters, just real progress.",
@@ -833,7 +876,8 @@
     "ar": "كل التزام يتحول إلى تغريدة. أشارك ما بنيته، وما انكسر، وما تعلمته. بلا فلاتر، فقط تقدم حقيقي.",
     "fr": "Chaque commit devient un tweet. Je partage ce que j'ai construit, ce qui a cassé, ce que j'ai appris. Sans filtre, juste du vrai progrès.",
     "it": "Ogni commit diventa un tweet. Condivido ciò che ho costruito, ciò che si è rotto, ciò che ho imparato. Senza filtri, solo vero progresso.",
-    "be": "Кожны коміт ператвараецца ў твіт. Я дзялюся тым, што зрабіў, што зламалася і што даведаўся. Без фільтраў, проста рэальны прагрэс."
+    "be": "Кожны коміт ператвараецца ў твіт. Я дзялюся тым, што зрабіў, што зламалася і што даведаўся. Без фільтраў, проста рэальны прагрэс.",
+    "hy": "Յուրաքանչյուր commit վերածվում է tweet-ի։ Կիսվում եմ այն ամենով, ինչ կառուցել եմ, ինչ կոտրվել է, ինչ սովորել եմ։ Առանց ֆիլտրերի, միայն իրական առաջընթաց։"
   },
   "k5avg": {
     "en": "5K avg views per week",
@@ -852,7 +896,8 @@
     "ar": "متوسط 5 آلاف مشاهدة أسبوعيًا",
     "fr": "5K vues en moyenne par semaine",
     "it": "5K visualizzazioni medie a settimana",
-    "be": "5K праглядаў у сярэднім за тыдзень"
+    "be": "5K праглядаў у сярэднім за тыдзень",
+    "hy": "Շաբաթական միջինը 5K դիտում"
   },
   "growaudience": {
     "en": "Grow audience",
@@ -871,7 +916,8 @@
     "ar": "نمِّ جمهورك",
     "fr": "Développez votre audience",
     "it": "Fai crescere il tuo pubblico",
-    "be": "Расці аўдыторыю"
+    "be": "Расці аўдыторыю",
+    "hy": "Աճեցրու լսարանը"
   },
   "peoplest": {
     "en": "People started watching. They reply, they share, they follow.",
@@ -890,7 +936,8 @@
     "ar": "بدأ الناس بالمشاهدة. يردون، يشاركون، ويتابعون.",
     "fr": "Les gens ont commencé à regarder. Ils répondent, partagent et suivent.",
     "it": "Le persone hanno iniziato a guardare. Rispondono, condividono e seguono.",
-    "be": "Людзі пачалі глядзець. Яны адказваюць, дзеляцца і падпісваюцца."
+    "be": "Людзі пачалі глядзець. Яны адказваюць, дзеляцца і падпісваюцца.",
+    "hy": "Մարդիկ սկսեցին դիտել։ Նրանք պատասխանում են, կիսվում և հետևում։"
   },
   "dollars10": {
     "en": "$10 per month",
@@ -909,7 +956,8 @@
     "ar": "10 دولارات شهريًا",
     "fr": "10 $ par mois",
     "it": "10 $ al mese",
-    "be": "$10 у месяц"
+    "be": "$10 у месяц",
+    "hy": "$10 ամսական"
   },
   "startlearn10": {
     "en": "Start learning in 10 seconds",
@@ -928,7 +976,8 @@
     "ar": "ابدأ التعلم في 10 ثوانٍ",
     "fr": "Commencez à apprendre en 10 secondes",
     "it": "Inizia a imparare in 10 secondi",
-    "be": "Пачні вучыцца за 10 секунд"
+    "be": "Пачні вучыцца за 10 секунд",
+    "hy": "Սկսիր սովորել 10 վայրկյանում"
   },
   "buildby": {
     "en": "Built by a 15-year-old developer from Russia 🇷🇺",
@@ -947,7 +996,8 @@
     "ar": "بناه مطور يبلغ من العمر 15 عامًا من روسيا 🇷🇺",
     "fr": "Créé par un développeur de 15 ans originaire de Russie 🇷🇺",
     "it": "Creato da uno sviluppatore quindicenne russo 🇷🇺",
-    "be": "Зроблена 15-гадовым распрацоўшчыкам з Расіі 🇷🇺"
+    "be": "Зроблена 15-гадовым распрацоўшчыкам з Расіі 🇷🇺",
+    "hy": "Ստեղծվել է 15-ամյա ծրագրավորողի կողմից Ռուսաստանից 🇷🇺"
   },
   "beaf": {
     "en": "BEFORE & AFTER",
@@ -966,7 +1016,8 @@
     "ar": "قبل وبعد",
     "fr": "AVANT & APRÈS",
     "it": "PRIMA & DOPO",
-    "be": "ДА І ПАСЛЯ"
+    "be": "ДА І ПАСЛЯ",
+    "hy": "ԱՌԱՋ & ՀԵՏՈ"
   },
   "redesign-title": {
     "en": "See how far it's come",
@@ -985,7 +1036,8 @@
     "ar": "انظر إلى أي مدى وصل",
     "fr": "Voyez jusqu'où c'est arrivé",
     "it": "Guarda quanto è arrivato lontano",
-    "be": "Паглядзі, як далёка ўсё зайшло"
+    "be": "Паглядзі, як далёка ўсё зайшло",
+    "hy": "Տես, թե որքան հեռու է գնացել"
   },
   "redesign-desc": {
     "en": "The old landing looked different. Way different. Click below to see the before version — the one that started it all.",
@@ -1004,7 +1056,8 @@
     "ar": "كانت الصفحة القديمة تبدو مختلفة. مختلفة جدًا. انقر أدناه لرؤية النسخة السابقة — تلك التي بدأت كل شيء.",
     "fr": "L'ancienne page d'accueil était différente. Vraiment différente. Cliquez ci-dessous pour voir la version d'avant — celle qui a tout commencé.",
     "it": "La vecchia landing era diversa. Molto diversa. Clicca qui sotto per vedere la versione precedente — quella che ha iniziato tutto.",
-    "be": "Стары лэндынг выглядаў інакш. Зусім інакш. Націсні ніжэй, каб убачыць версію «да» — тую, з якой усё пачыналася."
+    "be": "Стары лэндынг выглядаў інакш. Зусім інакш. Націсні ніжэй, կան ակա ыбачыць версію «да» — тую, з якой усё пачыналася.",
+    "hy": "Հին լենդինգը տարբեր տեսք ուներ։ Շատ տարբեր։ Սեղմիր ներքևում՝ տեսնելու «առաջ» տարբերակը՝ այն, որն ամեն ինչ սկսեց։"
   },
   "redesign-label-old": {
     "en": "Old design",
@@ -1023,7 +1076,8 @@
     "ar": "التصميم القديم",
     "fr": "Ancien design",
     "it": "Vecchio design",
-    "be": "Стары дызайн"
+    "be": "Стары дызайн",
+    "hy": "Հին դիզայն"
   },
   "redesign-btn-text": {
     "en": "View old landing →",
@@ -1042,7 +1096,8 @@
     "ar": "عرض الصفحة القديمة →",
     "fr": "Voir l'ancienne page →",
     "it": "Vedi la vecchia landing →",
-    "be": "Паглядзець стары лэндынг →"
+    "be": "Паглядзець стары лэндынг →",
+    "hy": "Դիտել հին լենդինգը →"
   },
   "redesign-hint-text": {
     "en": "(opens the second version of WordForge)",
@@ -1061,7 +1116,8 @@
     "ar": "(يفتح الإصدار الثاني من WordForge)",
     "fr": "(ouvre la deuxième version de WordForge)",
     "it": "(apre la seconda versione di WordForge)",
-    "be": "(адкрываецца другая версія WordForge)"
+    "be": "(адкрываецца другая версія WordForge)",
+    "hy": "(բացվում է WordForge-ի երկրորդ տարբերակը)"
   },
   "usalti": {
     "en": "users all time",
@@ -1080,6 +1136,7 @@
     "ar": "إجمالي المستخدمين",
     "fr": "utilisateurs au total",
     "it": "utenti totali",
-    "be": "карыстальнікаў за ўвесь час"
+    "be": "карыстальнікаў за ўвесь час",
+    "hy": "օգտատերեր ընդհանուր առմամբ"
   }
 }

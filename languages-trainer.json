@@ -16,7 +16,8 @@
     "ar": "اسحب يسارًا — لا أعرف · يمينًا — أعرف",
     "fr": "Glissez à gauche — je ne sais pas · à droite — je sais",
     "it": "Scorri a sinistra — non lo so · a destra — lo so",
-    "be": "Свайп улева — не ведаю · управа — ведаю"
+    "be": "Свайп улева — не ведаю · управа — ведаю",
+    "hy": "Սահեցրեք ձախ — չգիտեմ · աջ — գիտեմ"
   },
   "btn-dont-know": {
     "en": "Don't know",
@@ -35,7 +36,8 @@
     "ar": "لا أعرف",
     "fr": "Je ne sais pas",
     "it": "Non lo so",
-    "be": "Не ведаю"
+    "be": "Не ведаю",
+    "hy": "Չգիտեմ"
   },
   "btn-know": {
     "en": "Know",
@@ -54,7 +56,8 @@
     "ar": "أعرف",
     "fr": "Je sais",
     "it": "Lo so",
-    "be": "Ведаю"
+    "be": "Ведаю",
+    "hy": "Գիտեմ"
   },
   "empty-title": {
     "en": "No cards yet",
@@ -73,7 +76,8 @@
     "ar": "لا توجد بطاقات بعد",
     "fr": "Pas encore de cartes",
     "it": "Ancora nessuna carta",
-    "be": "Картак пакуль няма"
+    "be": "Картак пакуль няма",
+    "hy": "Դեռ քարտեր չկան"
   },
   "empty-desc": {
     "en": "Add your first card below to start learning.",
@@ -92,7 +96,8 @@
     "ar": "أضف بطاقتك الأولى أدناه لبدء التعلم.",
     "fr": "Ajoutez votre première carte ci-dessous pour commencer à apprendre.",
     "it": "Aggiungi la tua prima carta qui sotto per iniziare a imparare.",
-    "be": "Дадайце першую картку ніжэй, каб пачаць навучанне."
+    "be": "Дадайце першую картку ніжэй, каб пачаць навучанне.",
+    "hy": "Ավելացրեք ձեր առաջին քարտը ներքևում՝ սովորելը սկսելու համար։"
   },
   "done-title": {
     "en": "All done",
@@ -111,7 +116,8 @@
     "ar": "انتهى كل شيء",
     "fr": "Tout est terminé",
     "it": "Tutto fatto",
-    "be": "Усё гатова"
+    "be": "Усё гатова",
+    "hy": "Ամեն ինչ արված է"
   },
   "done-desc": {
     "en": "You've gone through the deck. Add more cards or start again.",
@@ -130,7 +136,8 @@
     "ar": "لقد أكملت المجموعة. أضف المزيد من البطاقات أو ابدأ من جديد.",
     "fr": "Vous avez parcouru tout le paquet. Ajoutez d'autres cartes ou recommencez.",
     "it": "Hai completato il mazzo. Aggiungi altre carte o ricomincia.",
-    "be": "Вы прайшлі ўсю калоду. Дадайце яшчэ картак або пачніце зноў."
+    "be": "Вы прайшлі ўсю калоду. Дадайце яшчэ картак або пачніце зноў.",
+    "hy": "Դուք անցել եք ամբողջ տախտակամածը։ Ավելացրեք ավելի շատ քարտեր կամ սկսեք նորից։"
   },
   "btn-start-again": {
     "en": "Start again",
@@ -149,7 +156,8 @@
     "ar": "ابدأ من جديد",
     "fr": "Recommencer",
     "it": "Ricomincia",
-    "be": "Пачаць зноў"
+    "be": "Пачаць зноў",
+    "hy": "Սկսել նորից"
   },
   "btn-create-text": {
     "en": "Add card",
@@ -168,7 +176,8 @@
     "ar": "أضف بطاقة",
     "fr": "Ajouter une carte",
     "it": "Aggiungi carta",
-    "be": "Дадаць картку"
+    "be": "Дадаць картку",
+    "hy": "Ավելացնել քարտ"
   },
   "create-hint": {
     "en": "New words appear in the deck",
@@ -187,7 +196,8 @@
     "ar": "تظهر الكلمات الجديدة في المجموعة",
     "fr": "Les nouveaux mots apparaissent dans le paquet",
     "it": "Le nuove parole appaiono nel mazzo",
-    "be": "Новыя словы з'яўляюцца ў калодзе"
+    "be": "Новыя словы з'яўляюцца ў калодзе",
+    "hy": "Նոր բառերը հայտնվում են տախտակամածում"
   },
   "btn-edit-text": {
     "en": "Edit Cards",
@@ -206,7 +216,8 @@
     "ar": "تحرير البطاقات",
     "fr": "Modifier les cartes",
     "it": "Modifica carte",
-    "be": "Рэдагаваць карткі"
+    "be": "Рэдагаваць карткі",
+    "hy": "Խմբագրել քարտերը"
   },
   "create-hint-edit": {
     "en": "Edit Cards",
@@ -225,7 +236,8 @@
     "ar": "تحرير البطاقات",
     "fr": "Modifier les cartes",
     "it": "Modifica carte",
-    "be": "Рэдагаваць карткі"
+    "be": "Рэдагаваць карткі",
+    "hy": "Խմբագրել քարտերը"
   },
   "footer-link": {
     "en": "Home",
@@ -244,7 +256,8 @@
     "ar": "الرئيسية",
     "fr": "Accueil",
     "it": "Home",
-    "be": "Галоўная"
+    "be": "Галоўная",
+    "hy": "Գլխավոր"
   },
   "modal-title-add": {
     "en": "Add card",
@@ -263,7 +276,8 @@
     "ar": "أضف بطاقة",
     "fr": "Ajouter une carte",
     "it": "Aggiungi carta",
-    "be": "Дадаць картку"
+    "be": "Дадаць картку",
+    "hy": "Ավելացնել քարտ"
   },
   "modal-label-word": {
     "en": "Word",
@@ -282,7 +296,8 @@
     "ar": "كلمة",
     "fr": "Mot",
     "it": "Parola",
-    "be": "Слова"
+    "be": "Слова",
+    "hy": "Բառ"
   },
   "input-word-placeholder": {
     "en": "e.g. apple",
@@ -301,7 +316,8 @@
     "ar": "مثال: تفاحة",
     "fr": "ex : pomme",
     "it": "es. mela",
-    "be": "напрыклад: яблык"
+    "be": "напрыклад: яблык",
+    "hy": "օր.՝ խնձոր"
   },
   "modal-label-translation": {
     "en": "Translation",
@@ -320,7 +336,8 @@
     "ar": "ترجمة",
     "fr": "Traduction",
     "it": "Traduzione",
-    "be": "Пераклад"
+    "be": "Пераклад",
+    "hy": "Թարգմանություն"
   },
   "input-translation-placeholder": {
     "en": "e.g. яблоко",
@@ -339,7 +356,8 @@
     "ar": "مثال: تفاحة",
     "fr": "ex : pomme",
     "it": "es. apple",
-    "be": "напрыклад: apple"
+    "be": "напрыклад: apple",
+    "hy": "օր.՝ apple"
   },
   "btn-modal-cancel": {
     "en": "Cancel",
@@ -358,7 +376,8 @@
     "ar": "إلغاء",
     "fr": "Annuler",
     "it": "Annulla",
-    "be": "Адмена"
+    "be": "Адмена",
+    "hy": "Չեղարկել"
   },
   "btn-modal-save": {
     "en": "Save",
@@ -377,7 +396,8 @@
     "ar": "حفظ",
     "fr": "Enregistrer",
     "it": "Salva",
-    "be": "Захаваць"
+    "be": "Захаваць",
+    "hy": "Պահպանել"
   },
   "btn-modal-delete-all-edit": {
     "en": "Delete all",
@@ -396,7 +416,8 @@
     "ar": "حذف الكل",
     "fr": "Tout supprimer",
     "it": "Elimina tutto",
-    "be": "Выдаліць усё"
+    "be": "Выдаліць усё",
+    "hy": "Ջնջել բոլորը"
   },
   "btn-modal-cancel-edit": {
     "en": "Cancel",
@@ -415,7 +436,8 @@
     "ar": "إلغاء",
     "fr": "Annuler",
     "it": "Annulla",
-    "be": "Адмена"
+    "be": "Адмена",
+    "hy": "Չեղարկել"
   },
   "card-label-front": {
     "en": "Word",
@@ -434,7 +456,8 @@
     "ar": "كلمة",
     "fr": "Mot",
     "it": "Parola",
-    "be": "Слова"
+    "be": "Слова",
+    "hy": "Բառ"
   },
   "card-label-back": {
     "en": "Translation",
@@ -453,7 +476,8 @@
     "ar": "ترجمة",
     "fr": "Traduction",
     "it": "Traduzione",
-    "be": "Пераклад"
+    "be": "Пераклад",
+    "hy": "Թարգմանություն"
   },
   "change_language": {
     "en": "🇬🇧",
@@ -472,7 +496,8 @@
     "ar": "🇸🇦",
     "fr": "🇫🇷",
     "it": "🇮🇹",
-    "be": "🇧🇾"
+    "be": "🇧🇾",
+    "hy": "🇦🇲"
   },
   "alert-fill-fields": {
     "en": "Please fill out all fields",
@@ -491,7 +516,8 @@
     "ar": "يرجى ملء جميع الحقول",
     "fr": "Veuillez remplir tous les champs",
     "it": "Compila tutti i campi",
-    "be": "Запоўніце ўсе палі"
+    "be": "Запоўніце ўсе палі",
+    "hy": "Խնդրում ենք լրացնել բոլոր դաշտերը"
   },
   "alert-max-chars": {
     "en": "Maximum 15 characters",
@@ -510,7 +536,8 @@
     "ar": "بحد أقصى 15 حرفًا",
     "fr": "Maximum 15 caractères",
     "it": "Massimo 15 caratteri",
-    "be": "Максімум 15 сімвалаў"
+    "be": "Максімум 15 сімвалаў",
+    "hy": "Առավելագույնը 15 նիշ"
   },
   "confirm-delete": {
     "en": "Are you sure you want to delete your progress?",
@@ -529,7 +556,8 @@
     "ar": "هل أنت متأكد أنك تريد حذف تقدمك؟",
     "fr": "Êtes-vous sûr de vouloir supprimer votre progression ?",
     "it": "Sei sicuro di voler eliminare i tuoi progressi?",
-    "be": "Вы ўпэўнены, што хочаце выдаліць увесь прагрэс?"
+    "be": "Вы ўпэўнены, што хочаце выдаліць увесь прагрэс?",
+    "hy": "Համոզվա՞ծ եք, որ ցանկանում եք ջնջել ձեր առաջընթացը։"
   },
   "addcard": {
     "en": "Add card",
@@ -548,7 +576,8 @@
     "ar": "أضف بطاقة",
     "fr": "Ajouter une carte",
     "it": "Aggiungi carta",
-    "be": "Дадаць картку"
+    "be": "Дадаць картку",
+    "hy": "Ավելացնել քարտ"
   },
   "addcardD": {
     "en": "New words appear in the deck",
@@ -567,7 +596,8 @@
     "ar": "تظهر الكلمات الجديدة في المجموعة",
     "fr": "Les nouveaux mots apparaissent dans le paquet",
     "it": "Le nuove parole appaiono nel mazzo",
-    "be": "Новыя словы з'яўляюцца ў калодзе"
+    "be": "Новыя словы з'яўляюцца ў калодзе",
+    "hy": "Նոր բառերը հայտնվում են տախտակամածում"
   },
   "editcard": {
     "en": "Edit Cards",
@@ -586,7 +616,8 @@
     "ar": "تحرير البطاقات",
     "fr": "Modifier les cartes",
     "it": "Modifica carte",
-    "be": "Рэдагаваць карткі"
+    "be": "Рэдагаваць карткі",
+    "hy": "Խմբագրել քարտերը"
   },
   "editcardD": {
     "en": "Edit Cards",
@@ -605,7 +636,8 @@
     "ar": "تحرير البطاقات",
     "fr": "Modifier les cartes",
     "it": "Modifica carte",
-    "be": "Рэдагаваць карткі"
+    "be": "Рэдагаваць карткі",
+    "hy": "Խմբագրել քարտերը"
   },
   "btn-delete-card": {
     "en": "Delete",
@@ -624,7 +656,8 @@
     "ar": "حذف",
     "fr": "Supprimer",
     "it": "Elimina",
-    "be": "Выдаліць"
+    "be": "Выдаліць",
+    "hy": "Ջնջել"
   },
   "statistic": {
     "en": "📈 Statistics",
@@ -643,7 +676,8 @@
     "ar": "📈 الإحصائيات",
     "fr": "📈 Statistiques",
     "it": "📈 Statistiche",
-    "be": "📈 Статыстыка"
+    "be": "📈 Статыстыка",
+    "hy": "📈 Վիճակագրություն"
   },
   "progress": {
     "en": "Progress",
@@ -662,7 +696,8 @@
     "ar": "التقدم",
     "fr": "Progression",
     "it": "Progresso",
-    "be": "Прагрэс"
+    "be": "Прагрэс",
+    "hy": "Առաջընթաց"
   },
   "distrib": {
     "en": "Distribution",
@@ -681,7 +716,8 @@
     "ar": "التوزيع",
     "fr": "Répartition",
     "it": "Distribuzione",
-    "be": "Размеркаванне"
+    "be": "Размеркаванне",
+    "hy": "Բաշխում"
   },
   "total_card": {
     "en": "Total cards",
@@ -700,7 +736,8 @@
     "ar": "إجمالي البطاقات",
     "fr": "Total des cartes",
     "it": "Carte totali",
-    "be": "Усяго картак"
+    "be": "Усяго картак",
+    "hy": "Ընդհանուր քարտեր"
   },
   "learned": {
     "en": "Learned",
@@ -719,7 +756,8 @@
     "ar": "تم تعلمها",
     "fr": "Apprises",
     "it": "Imparate",
-    "be": "Вывучаныя"
+    "be": "Вывучаныя",
+    "hy": "Սովորված"
   },
   "streksStat": {
     "en": "Streak",
@@ -738,7 +776,8 @@
     "ar": "السلسلة",
     "fr": "Série",
     "it": "Serie",
-    "be": "Серыя"
+    "be": "Серыя",
+    "hy": "Շարք"
   },
   "today": {
     "en": "Today",
@@ -757,7 +796,8 @@
     "ar": "اليوم",
     "fr": "Aujourd'hui",
     "it": "Oggi",
-    "be": "Сёння"
+    "be": "Сёння",
+    "hy": "Այսօր"
   },
   "import": {
     "en": "Import",
@@ -776,7 +816,8 @@
     "ar": "استيراد",
     "fr": "Importer",
     "it": "Importa",
-    "be": "Імпарт"
+    "be": "Імпарт",
+    "hy": "Ներմուծել"
   },
   "export": {
     "en": "Export",
@@ -795,7 +836,8 @@
     "ar": "تصدير",
     "fr": "Exporter",
     "it": "Esporta",
-    "be": "Экспарт"
+    "be": "Экспарт",
+    "hy": "Արտահանել"
   },
   "importexportcardD": {
     "en": "Import / export Cards",
@@ -814,7 +856,8 @@
     "ar": "استيراد / تصدير البطاقات",
     "fr": "Importer / exporter les cartes",
     "it": "Importa / esporta carte",
-    "be": "Імпарт / экспарт картак"
+    "be": "Імпарт / экспарт картак",
+    "hy": "Ներմուծել / արտահանել քարտերը"
   },
   "txt-word": {
     "en": "word",
@@ -833,7 +876,8 @@
     "ar": "كلمة",
     "fr": "mot",
     "it": "parola",
-    "be": "слова"
+    "be": "слова",
+    "hy": "բառ"
   },
   "txt-translation": {
     "en": "translation",
@@ -852,7 +896,8 @@
     "ar": "ترجمة",
     "fr": "traduction",
     "it": "traduzione",
-    "be": "пераклад"
+    "be": "пераклад",
+    "hy": "թարգմանություն"
   },
   "multi_verse_accounts": {
     "en": "Multi-Verse Accounts",
@@ -871,7 +916,8 @@
     "ar": "حسابات الكون المتعدد",
     "fr": "Comptes Multi-Verse",
     "it": "Account Multi-Verse",
-    "be": "Мульцісвет акаўнтаў"
+    "be": "Мульцісвет акаўнтаў",
+    "hy": "Բազմատիեզերք հաշիվներ"
   },
   "whatsit": {
     "en": "What's it?",
@@ -890,7 +936,8 @@
     "ar": "ما هذا؟",
     "fr": "Qu'est-ce que c'est ?",
     "it": "Cos'è?",
-    "be": "Што гэта?"
+    "be": "Што гэта?",
+    "hy": "Ի՞նչ է սա"
   },
   "modalAccountsContainerText": {
     "en": "Multi-Verse Profiles - separate accounts for each language. Learn English? German? Russian? Switch anytime, cards never mix",
@@ -909,7 +956,8 @@
     "ar": "ملفات الكون المتعدد - حسابات منفصلة لكل لغة. تتعلم الإنجليزية؟ الألمانية؟ الروسية؟ بدّل في أي وقت، البطاقات لا تختلط أبدًا",
     "fr": "Profils Multi-Verse - des comptes séparés pour chaque langue. Vous apprenez l'anglais ? L'allemand ? Le russe ? Changez à tout moment, les cartes ne se mélangent jamais",
     "it": "Profili Multi-Verse - account separati per ogni lingua. Impari l'inglese? Il tedesco? Il russo? Cambia in qualsiasi momento, le carte non si mescolano mai",
-    "be": "Мульцісвет профіляў - асобныя акаўнты для кожнай мовы. Вучыце англійскую? Нямецкую? Рускую? Пераключайцеся ў любы час, карткі ніколі не змешваюцца"
+    "be": "Мульцісвет профіляў - асобныя акаўнты для кожнай мовы. Вучыце англійскую? Нямецкую? Рускую? Пераключайцеся ў любы час, карткі ніколі не змешваюцца",
+    "hy": "Բազմատիեզերք պրոֆիլներ - առանձին հաշիվներ յուրաքանչյուր լեզվի համար։ Սովորու՞մ եք անգլերեն։ Գերմաներեն։ Ռուսերեն։ Անցեք ցանկացած պահի, քարտերը երբեք չեն խառնվում"
   },
   "deletealldata": {
     "en": "Delete all data",
@@ -928,7 +976,8 @@
     "ar": "حذف جميع البيانات",
     "fr": "Supprimer toutes les données",
     "it": "Elimina tutti i dati",
-    "be": "Выдаліць усе даныя"
+    "be": "Выдаліць усе даныя",
+    "hy": "Ջնջել բոլոր տվյալները"
   },
   "all-cards-county": {
     "en": "Create new account",
@@ -947,7 +996,8 @@
     "ar": "إنشاء حساب جديد",
     "fr": "Créer un nouveau compte",
     "it": "Crea nuovo account",
-    "be": "Стварыць новы акаўнт"
+    "be": "Стварыць новы акаўнт",
+    "hy": "Ստեղծել նոր հաշիվ"
   },
   "whatslang": {
     "en": "What language do you want to learn?",
@@ -966,7 +1016,8 @@
     "ar": "ما اللغة التي تريد تعلمها؟",
     "fr": "Quelle langue voulez-vous apprendre ?",
     "it": "Quale lingua vuoi imparare?",
-    "be": "Якую мову вы хочаце вывучыць?"
+    "be": "Якую мову вы хочаце вывучыць?",
+    "hy": "Ո՞ր լեզուն եք ցանկանում սովորել"
   },
   "dropdownBtn": {
     "en": "Choose language",
@@ -985,7 +1036,8 @@
     "ar": "اختر اللغة",
     "fr": "Choisir la langue",
     "it": "Scegli la lingua",
-    "be": "Выберыце мову"
+    "be": "Выберыце мову",
+    "hy": "Ընտրել լեզուն"
   },
   "continue": {
     "en": "Continue",
@@ -1004,7 +1056,8 @@
     "ar": "متابعة",
     "fr": "Continuer",
     "it": "Continua",
-    "be": "Працягнуць"
+    "be": "Працягнуць",
+    "hy": "Շարունակել"
   },
   "all_cards": {
     "en": "All Cards",
@@ -1023,7 +1076,8 @@
     "ar": "جميع البطاقات",
     "fr": "Toutes les cartes",
     "it": "Tutte le carte",
-    "be": "Усе карткі"
+    "be": "Усе карткі",
+    "hy": "Բոլոր քարտերը"
   },
   "word_label": {
     "en": "Word",
@@ -1042,7 +1096,8 @@
     "ar": "كلمة",
     "fr": "Mot",
     "it": "Parola",
-    "be": "Слова"
+    "be": "Слова",
+    "hy": "Բառ"
   },
   "translation_label": {
     "en": "Translation",
@@ -1061,7 +1116,8 @@
     "ar": "ترجمة",
     "fr": "Traduction",
     "it": "Traduzione",
-    "be": "Пераклад"
+    "be": "Пераклад",
+    "hy": "Թարգմանություն"
   },
   "other": {
     "en": "Other",
@@ -1080,7 +1136,8 @@
     "ar": "أخرى",
     "fr": "Autre",
     "it": "Altro",
-    "be": "Іншае"
+    "be": "Іншае",
+    "hy": "Այլ"
   },
   "abt": {
     "en": "ABOUT",
@@ -1099,7 +1156,8 @@
     "ar": "حول",
     "fr": "À PROPOS",
     "it": "INFORMAZIONI",
-    "be": "ПРА ПРАЕКТ"
+    "be": "ПРА ПРАЕКТ",
+    "hy": "ՄԵՐ ՄԱՍԻՆ"
   },
   "discribe-abt": {
     "en": "Simple vocabulary trainer. No sign-up, no payments. Just open and learn.",
@@ -1118,7 +1176,8 @@
     "ar": "مدرب مفردات بسيط. بدون تسجيل، بدون دفع. فقط افتح وتعلم.",
     "fr": "Entraîneur de vocabulaire simple. Sans inscription, sans paiement. Ouvrez et apprenez.",
     "it": "Semplice trainer di vocaboli. Nessuna registrazione, nessun pagamento. Apri e impara.",
-    "be": "Просты трэнажор слоўнікавага запасу. Без рэгістрацыі, без плацяжоў. Проста адкрый і вучы."
+    "be": "Просты трэнажор слоўнікавага запасу. Без рэгістрацыі, без плацяжоў. Проста адкрый і вучы.",
+    "hy": "Պարզ բառապաշարի մարզիչ։ Առանց գրանցման, առանց վճարումների։ Պարզապես բացեք և սովորեք։"
   },
   "localstorage-f": {
     "en": "🌗 LocalStorage",
@@ -1137,7 +1196,8 @@
     "ar": "🌗 التخزين المحلي",
     "fr": "🌗 Stockage local",
     "it": "🌗 Archiviazione locale",
-    "be": "🌗 Лакальнае сховішча"
+    "be": "🌗 Лакальнае сховішча",
+    "hy": "🌗 Տեղական պահոց"
   },
   "Online-f": {
     "en": "🌍 Online",
@@ -1156,7 +1216,8 @@
     "ar": "🌍 متصل",
     "fr": "🌍 En ligne",
     "it": "🌍 Online",
-    "be": "🌍 Анлайн"
+    "be": "🌍 Анлайн",
+    "hy": "🌍 Առցանց"
   },
   "Stats-f": {
     "en": "📊 Stats",
@@ -1175,7 +1236,8 @@
     "ar": "📊 الإحصائيات",
     "fr": "📊 Stats",
     "it": "📊 Statistiche",
-    "be": "📊 Статыстыка"
+    "be": "📊 Статыстыка",
+    "hy": "📊 Վիճակագրություն"
   },
   "Streaks-f": {
     "en": "🎯 Streaks",
@@ -1194,7 +1256,8 @@
     "ar": "🎯 السلاسل",
     "fr": "🎯 Séries",
     "it": "🎯 Serie",
-    "be": "🎯 Серіі"
+    "be": "🎯 Серіі",
+    "hy": "🎯 Շարքեր"
   },
   "footer-info": {
     "en": "Built by 15-yo dev • 240+ days #buildinpublic",
@@ -1213,7 +1276,8 @@
     "ar": "بناه مطور يبلغ 15 عامًا • أكثر من 240 يومًا #buildinpublic",
     "fr": "Créé par un dev de 15 ans • 240+ jours #buildinpublic",
     "it": "Creato da uno sviluppatore di 15 anni • 240+ giorni #buildinpublic",
-    "be": "Зроблена 15-гадовым распрацоўшчыкам • 240+ дзён #buildinpublic"
+    "be": "Зроблена 15-гадовым распрацоўшчыкам • 240+ дзён #buildinpublic",
+    "hy": "Ստեղծվել է 15-ամյա ծրագրավորողի կողմից • 240+ օր #buildinpublic"
   },
   "news-txt": {
     "en": "LATEST NEWS",
@@ -1232,7 +1296,8 @@
     "ar": "آخر الأخبار",
     "fr": "DERNIÈRES NOUVELLES",
     "it": "ULTIME NOTIZIE",
-    "be": "АПОШНЯЯ НАВІНА"
+    "be": "АПОШНЯЯ НАВІНА",
+    "hy": "ՎԵՐՋԻՆ ՆՈՐՈՒԹՅՈՒՆՆԵՐԸ"
   },
   "premiumTitle": {
     "en": "WordForge Premium",
@@ -1251,7 +1316,8 @@
     "ar": "WordForge Premium",
     "fr": "WordForge Premium",
     "it": "WordForge Premium",
-    "be": "WordForge Premium"
+    "be": "WordForge Premium",
+    "hy": "WordForge Premium"
   },
   "premiumSubtitle": {
     "en": "Stop memorizing. Start owning.",
@@ -1270,7 +1336,8 @@
     "ar": "توقف عن الحفظ. ابدأ بالتملك.",
     "fr": "Arrêtez de mémoriser. Commencez à maîtriser.",
     "it": "Smetti di memorizzare. Inizia a padroneggiare.",
-    "be": "Перастань запамінаць. Пачні валодаць."
+    "be": "Перастань запамінаць. Пачні валодаць.",
+    "hy": "Դադարեք անգիր անել։ Սկսեք տիրապետել։"
   },
   "feat1": {
     "en": "🌗 Custom themes",
@@ -1289,7 +1356,8 @@
     "ar": "🌗 سمات مخصصة",
     "fr": "🌗 Thèmes personnalisés",
     "it": "🌗 Temi personalizzati",
-    "be": "🌗 Кастомныя тэмы"
+    "be": "🌗 Кастомныя тэмы",
+    "hy": "🌗 Հատուկ թեմաներ"
   },
   "feat2": {
     "en": "📊 Visual stats",
@@ -1308,7 +1376,8 @@
     "ar": "📊 إحصائيات مرئية",
     "fr": "📊 Statistiques visuelles",
     "it": "📊 Statistiche visive",
-    "be": "📊 Візуальная статыстыка"
+    "be": "📊 Візуальная статыстыка",
+    "hy": "📊 Վիզուալ վիճակագրություն"
   },
   "feat3": {
     "en": "☁️ Cloud sync",
@@ -1327,7 +1396,8 @@
     "ar": "☁️ مزامنة سحابية",
     "fr": "☁️ Synchronisation cloud",
     "it": "☁️ Sincronizzazione cloud",
-    "be": "☁️ Хмарная сінхранізацыя"
+    "be": "☁️ Хмарная сінхранізацыя",
+    "hy": "☁️ Ամպային համաժամացում"
   },
   "feat4": {
     "en": "📑 Anki/PDF",
@@ -1346,7 +1416,8 @@
     "ar": "📑 Anki/PDF",
     "fr": "📑 Anki/PDF",
     "it": "📑 Anki/PDF",
-    "be": "📑 Anki/PDF"
+    "be": "📑 Anki/PDF",
+    "hy": "📑 Anki/PDF"
   },
   "feat5": {
     "en": "🔓 Unlimited cards",
@@ -1365,7 +1436,8 @@
     "ar": "🔓 بطاقات غير محدودة",
     "fr": "🔓 Cartes illimitées",
     "it": "🔓 Carte illimitate",
-    "be": "🔓 Безліміт картак"
+    "be": "🔓 Безліміт картак",
+    "hy": "🔓 Անսահմանափակ քարտեր"
   },
   "feat6": {
     "en": "⚡ Priority support",
@@ -1384,7 +1456,8 @@
     "ar": "⚡ دعم ذو أولوية",
     "fr": "⚡ Support prioritaire",
     "it": "⚡ Supporto prioritario",
-    "be": "⚡ Прыярытэтная падтрымка"
+    "be": "⚡ Прыярытэтная падтрымка",
+    "hy": "⚡ Առաջնահերթ աջակցություն"
   },
   "premiumPrice": {
     "en": "$4 /month",
@@ -1403,7 +1476,8 @@
     "ar": "4 دولارات /شهر",
     "fr": "4 $ /mois",
     "it": "4 $ /mese",
-    "be": "$4 /месяц"
+    "be": "$4 /месяц",
+    "hy": "$4 /ամիս"
   },
   "premiumSave": {
     "en": "or $45/year",
@@ -1422,7 +1496,8 @@
     "ar": "أو 45 دولارًا /سنة",
     "fr": "ou 45 $ /an",
     "it": "o 45 $ /anno",
-    "be": "або $45/год"
+    "be": "або $45/год",
+    "hy": "կամ $45/տարի"
   },
   "premiumButton": {
     "en": "Get Premium →",
@@ -1441,7 +1516,8 @@
     "ar": "احصل على بريميوم →",
     "fr": "Obtenir Premium →",
     "it": "Ottieni Premium →",
-    "be": "Атрымаць Premium →"
+    "be": "Атрымаць Premium →",
+    "hy": "Ստանալ Premium →"
   },
   "premiumFooterFree": {
     "en": "Free version works forever.",
@@ -1460,7 +1536,8 @@
     "ar": "النسخة المجانية تعمل إلى الأبد.",
     "fr": "La version gratuite fonctionne pour toujours.",
     "it": "La versione gratuita funziona per sempre.",
-    "be": "Бясплатная версія працуе вечна."
+    "be": "Бясплатная версія працуе вечна.",
+    "hy": "Անվճար տարբերակը աշխատում է ընդմիշտ։"
   },
   "codeLabel": {
     "en": "code:",
@@ -1479,7 +1556,8 @@
     "ar": "الرمز:",
     "fr": "code :",
     "it": "codice:",
-    "be": "код:"
+    "be": "код:",
+    "hy": "կոդ՝"
   },
   "activateButton": {
     "en": "Active",
@@ -1498,7 +1576,8 @@
     "ar": "تفعيل",
     "fr": "Activer",
     "it": "Attiva",
-    "be": "Актываваць"
+    "be": "Актываваць",
+    "hy": "Ակտիվացնել"
   },
   "premiumFooterSecure": {
     "en": "Special secure code for active Premium mode without sign-up.",
@@ -1517,7 +1596,8 @@
     "ar": "رمز أمان خاص لتفعيل وضع بريميوم دون تسجيل.",
     "fr": "Code sécurisé spécial pour activer le mode Premium sans inscription.",
     "it": "Codice di sicurezza speciale per attivare la modalità Premium senza registrazione.",
-    "be": "Спецыяльны код для актывацыі Premium без рэгістрацыі."
+    "be": "Спецыяльны код для актывацыі Premium без рэгістрацыі.",
+    "hy": "Հատուկ անվտանգության կոդ՝ Premium ռեժիմը առանց գրանցման ակտիվացնելու համար։"
   },
   "translate-learned-count": {
     "en": "Learned cards",
@@ -1536,7 +1616,8 @@
     "ar": "البطاقات المتعلمة",
     "fr": "Cartes apprises",
     "it": "Carte imparate",
-    "be": "Вывучаныя карткі"
+    "be": "Вывучаныя карткі",
+    "hy": "Սովորված քարտեր"
   },
   "translate-hide-learned-cards": {
     "en": "Hide learned cards",
@@ -1555,7 +1636,8 @@
     "ar": "إخفاء البطاقات المتعلمة",
     "fr": "Masquer les cartes apprises",
     "it": "Nascondi carte imparate",
-    "be": "Схаваць вывучаныя"
+    "be": "Схаваць вывучаныя",
+    "hy": "Թաքցնել սովորված քարտերը"
   },
   "coinsStat": {
     "en": "Coins",
@@ -1574,7 +1656,8 @@
     "ar": "العملات",
     "fr": "Pièces",
     "it": "Monete",
-    "be": "Манеты"
+    "be": "Манеты",
+    "hy": "Մետաղադրամներ"
   },
   "LearnedRateStat": {
     "en": "Learned rate",
@@ -1593,7 +1676,8 @@
     "ar": "معدل التعلم",
     "fr": "Taux d'apprentissage",
     "it": "Tasso di apprendimento",
-    "be": "Працэнт вывучаных"
+    "be": "Працэнт вывучаных",
+    "hy": "Սովորման տոկոս"
   },
   "title-settings": {
     "en": "Settings",
@@ -1612,7 +1696,8 @@
     "ar": "الإعدادات",
     "fr": "Paramètres",
     "it": "Impostazioni",
-    "be": "Налады"
+    "be": "Налады",
+    "hy": "Կարգավորումներ"
   },
   "foch": {
     "en": "Font change",
@@ -1631,7 +1716,8 @@
     "ar": "تغيير الخط",
     "fr": "Changement de police",
     "it": "Cambio font",
-    "be": "Змена шрыфта"
+    "be": "Змена шрыфта",
+    "hy": "Տառատեսակի փոփոխություն"
   },
   "onpa": {
     "en": "On particles",
@@ -1650,7 +1736,8 @@
     "ar": "تشغيل الجزيئات",
     "fr": "Activer les particules",
     "it": "Attiva particelle",
-    "be": "Уключыць часціцы"
+    "be": "Уключыць часціцы",
+    "hy": "Միացնել մասնիկները"
   },
   "timerTitle": {
     "en": "Timer",
@@ -1669,7 +1756,8 @@
     "ar": "المؤقت",
     "fr": "Minuteur",
     "it": "Timer",
-    "be": "Таймер"
+    "be": "Таймер",
+    "hy": "Ժամաչափ"
   },
   "starttxt": {
     "en": "Start",
@@ -1688,7 +1776,8 @@
     "ar": "ابدأ",
     "fr": "Démarrer",
     "it": "Inizia",
-    "be": "Пачаць"
+    "be": "Пачаць",
+    "hy": "Սկսել"
   },
   "timer-footer": {
     "en": "Timer on 15 minutes to practice your cards",
@@ -1707,7 +1796,8 @@
     "ar": "مؤقت لمدة 15 دقيقة لتدريب بطاقاتك",
     "fr": "Minuteur de 15 minutes pour pratiquer vos cartes",
     "it": "Timer di 15 minuti per esercitarti con le tue carte",
-    "be": "Таймер на 15 хвілін для трэніроўкі картак"
+    "be": "Таймер на 15 хвілін для трэніроўкі картак",
+    "hy": "15 րոպեանոց ժամաչափ՝ քարտերը մարզելու համար"
   },
   "txt-chooseway": {
     "en": "Choose way to improve your skills",
@@ -1726,7 +1816,8 @@
     "ar": "اختر طريقة لتحسين مهاراتك",
     "fr": "Choisissez comment améliorer vos compétences",
     "it": "Scegli come migliorare le tue abilità",
-    "be": "Выберыце спосаб палепшыць свае навыкі"
+    "be": "Выберыце спосаб палепшыць свае навыкі",
+    "hy": "Ընտրեք ձեր հմտությունները բարելավելու եղանակը"
   },
   "txtImTrSk": {
     "en": "Improve translate skills",
@@ -1745,7 +1836,8 @@
     "ar": "تحسين مهارات الترجمة",
     "fr": "Améliorer les compétences de traduction",
     "it": "Migliora le abilità di traduzione",
-    "be": "Палепшыць навыкі перакладу"
+    "be": "Палепшыць навыкі перакладу",
+    "hy": "Բարելավել թարգմանության հմտությունները"
   },
   "txtChoosecorrect": {
     "en": "Choose correct translate of word from your random card",
@@ -1764,7 +1856,8 @@
     "ar": "اختر الترجمة الصحيحة للكلمة من بطاقتك العشوائية",
     "fr": "Choisissez la traduction correcte du mot de votre carte aléatoire",
     "it": "Scegli la traduzione corretta della parola dalla tua carta casuale",
-    "be": "Выберыце правільны пераклад слова з вашай выпадковай карткі"
+    "be": "Выберыце правільны пераклад слова з вашай выпадковай карткі",
+    "hy": "Ընտրեք ձեր պատահական քարտից բառի ճիշտ թարգմանությունը"
   },
   "txt-uneed": {
     "en": "You need to choose correct answer.",
@@ -1783,7 +1876,8 @@
     "ar": "عليك اختيار الإجابة الصحيحة.",
     "fr": "Vous devez choisir la bonne réponse.",
     "it": "Devi scegliere la risposta corretta.",
-    "be": "Вам трэба выбраць правільны адказ."
+    "be": "Вам трэба выбраць правільны адказ.",
+    "hy": "Դուք պետք է ընտրեք ճիշտ պատասխանը։"
   },
   "word": {
     "en": "word",
@@ -1802,6 +1896,7 @@
     "ar": "كلمة",
     "fr": "mot",
     "it": "parola",
-    "be": "слова"
+    "be": "слова",
+    "hy": "բառ"
   }
 }
