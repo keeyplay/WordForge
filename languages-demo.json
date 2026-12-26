@@ -1,24 +1,4 @@
 {
-  "logo-txt": {
-    "en": "WordForge",
-    "ru": "WordForge",
-    "de": "WordForge",
-    "pl": "WordForge",
-    "sr": "WordForge",
-    "ja": "WordForge",
-    "ka": "WordForge",
-    "el": "WordForge",
-    "es": "WordForge",
-    "pt": "WordForge",
-    "fi": "WordForge",
-    "zh": "WordForge",
-    "hi": "WordForge",
-    "ar": "WordForge",
-    "fr": "WordForge",
-    "it": "WordForge",
-    "be": "WordForge",
-    "hy": "WordForge"
-  },
   "lewo": {
     "en": "Learn words.",
     "ru": "Учи слова.",

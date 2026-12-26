@@ -162,4 +162,4 @@ i need add/fix:
 - make backend part of site (auth, coin topof users) with FastApi
 - make coin shop (buy custom theme)
 - make Беларускі language +
-- optimise translate system(delete not trnslated words)
+- optimise translate system (delete not translated words) +

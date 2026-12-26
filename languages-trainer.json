@@ -1299,26 +1299,6 @@
     "be": "АПОШНЯЯ НАВІНА",
     "hy": "ՎԵՐՋԻՆ ՆՈՐՈՒԹՅՈՒՆՆԵՐԸ"
   },
-  "premiumTitle": {
-    "en": "WordForge Premium",
-    "ru": "WordForge Premium",
-    "de": "WordForge Premium",
-    "pl": "WordForge Premium",
-    "sr": "WordForge Premium",
-    "ja": "WordForge Premium",
-    "ka": "WordForge Premium",
-    "el": "WordForge Premium",
-    "es": "WordForge Premium",
-    "pt": "WordForge Premium",
-    "fi": "WordForge Premium",
-    "zh": "WordForge Premium",
-    "hi": "WordForge Premium",
-    "ar": "WordForge Premium",
-    "fr": "WordForge Premium",
-    "it": "WordForge Premium",
-    "be": "WordForge Premium",
-    "hy": "WordForge Premium"
-  },
   "premiumSubtitle": {
     "en": "Stop memorizing. Start owning.",
     "ru": "Перестань запоминать. Начни владеть.",
@@ -1398,26 +1378,6 @@
     "it": "☁️ Sincronizzazione cloud",
     "be": "☁️ Хмарная сінхранізацыя",
     "hy": "☁️ Ամպային համաժամացում"
-  },
-  "feat4": {
-    "en": "📑 Anki/PDF",
-    "ru": "📑 Anki/PDF",
-    "de": "📑 Anki/PDF Export",
-    "pl": "📑 Anki/PDF",
-    "sr": "📑 Anki/PDF",
-    "ja": "📑 Anki/PDF",
-    "ka": "📑 Anki/PDF",
-    "el": "📑 Anki/PDF",
-    "es": "📑 Anki/PDF",
-    "pt": "📑 Anki/PDF",
-    "fi": "📑 Anki/PDF",
-    "zh": "📑 Anki/PDF",
-    "hi": "📑 Anki/PDF",
-    "ar": "📑 Anki/PDF",
-    "fr": "📑 Anki/PDF",
-    "it": "📑 Anki/PDF",
-    "be": "📑 Anki/PDF",
-    "hy": "📑 Anki/PDF"
   },
   "feat5": {
     "en": "🔓 Unlimited cards",
