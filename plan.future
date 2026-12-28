@@ -163,3 +163,4 @@ i need add/fix:
 - make coin shop (buy custom theme)
 - make Беларускі language +
 - optimise translate system (delete not translated words) +
+- make coinshop with json data and function to create html scheme
