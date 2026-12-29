@@ -164,3 +164,4 @@ i need add/fix:
 - make Беларускі language +
 - optimise translate system (delete not translated words) +
 - make coinshop with json data and function to create html scheme
+- make "Review old cards" system
