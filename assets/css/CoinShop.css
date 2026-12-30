@@ -1,0 +1,41 @@
+#CoinShop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    
+    background-color: rgba(0, 0, 0, 0.9);
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#CoinShpModal {
+    max-width: 1500px;
+    max-height: 95vh;
+}
+
+#headerShop {
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+#titileShop {
+    font-size: 60px;
+}
+
+#closeShop {
+    font-size: 60px;
+    color: white;
+    background-color: red;
+    border-radius: 50%;
+    height: 80px;
+    width: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 5px rgb(104, 0, 0) solid;
+}
