@@ -1590,3 +1590,21 @@ video {
     color: gray;
     margin-top: -5px;
 }
+
+#ChristmasTree {
+    position: fixed;
+    right: 100px;
+    bottom: -10px;
+    z-index: 10000;
+}
+
+#ChristmasTree img {
+    width: 100px;
+
+    transition: 0.5s ease;
+}
+
+#ChristmasTree img:hover {
+    width: 150px;
+    cursor: pointer;
+}
